@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+coverage/
+
+# environment / secrets — NEVER commit
+.env
+.env.*
+!.env.example
+
+# editor noise
+.DS_Store
+*.log
+
+# NOTE: `.kiro/` is intentionally NOT ignored. It is committed at repo root
+# (specs, steering, hooks). Kiroween disqualification guard: `gitignore-guard`.

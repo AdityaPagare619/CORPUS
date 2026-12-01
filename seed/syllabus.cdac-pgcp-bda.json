@@ -1,0 +1,107 @@
+{
+  "slug": "cdac-pgcp-bda",
+  "name": "C-DAC PGCP-BDA",
+  "totalHours": 1200,
+  "note": "Predefined syllabus skeleton. Every concept added under a module must carry a unique slug, a valid module, weight_hours, >= 2 keywords, and seed_questions[]. Module slugs + weights + keywords below are taken verbatim from docs/CDAC-SIMULATION.md; fixed concept nodes (~75) are layered on in a later step. Hours sum to exactly 1200 (arithmetic checked).",
+  "modules": [
+    {
+      "n": 1,
+      "slug": "linux",
+      "name": "Linux Programming & Cloud",
+      "weight_hours": 60,
+      "keywords": ["Ubuntu VM", "Bash", "Git", "AWS", "shell"],
+      "tools": ["Ubuntu VM", "Bash", "Git", "AWS"],
+      "evidence": "Proof (exit code 0)"
+    },
+    {
+      "n": 2,
+      "slug": "dbms",
+      "name": "Data Collection & DBMS",
+      "weight_hours": 120,
+      "keywords": ["MySQL Workbench", "MongoDB", "SQL", "DBMS", "data collection"],
+      "tools": ["MySQL Workbench", "MongoDB", "SQL"],
+      "evidence": "Proof (CLI run) / Claimed"
+    },
+    {
+      "n": 3,
+      "slug": "python",
+      "name": "Python & R Programming",
+      "weight_hours": 120,
+      "keywords": ["Spyder", "Colab", "RStudio", "Python", "R"],
+      "tools": ["Spyder", "Colab", "RStudio"],
+      "evidence": "Proof (executed cells / exit 0)"
+    },
+    {
+      "n": 4,
+      "slug": "java",
+      "name": "Java Programming",
+      "weight_hours": 90,
+      "keywords": ["IntelliJ", "Eclipse", "javac", "Java"],
+      "tools": ["IntelliJ / Eclipse", "javac"],
+      "evidence": "Proof (compile/run exit 0)"
+    },
+    {
+      "n": 5,
+      "slug": "bigdata",
+      "name": "Big Data Technologies",
+      "weight_hours": 180,
+      "keywords": ["HDFS", "Hive", "PySpark", "Kafka", "Airflow", "Spark"],
+      "tools": ["HDFS", "Hive", "PySpark", "Kafka", "Airflow"],
+      "evidence": "Proof (job logs / executed cells)"
+    },
+    {
+      "n": 6,
+      "slug": "stats",
+      "name": "Advanced Analytics (Stats)",
+      "weight_hours": 90,
+      "keywords": ["Pandas", "SciPy", "statistics", "analytics", "Colab"],
+      "tools": ["Spyder", "Colab", "Pandas/SciPy"],
+      "evidence": "Proof (executed outputs)"
+    },
+    {
+      "n": 7,
+      "slug": "ml",
+      "name": "Practical ML / DL / GenAI",
+      "weight_hours": 150,
+      "keywords": ["sklearn", "PyTorch", "Colab", "Kaggle", "machine learning", "GenAI"],
+      "tools": ["Colab (T4)", "Kaggle", "sklearn/PyTorch"],
+      "evidence": "Proof (executed metrics)"
+    },
+    {
+      "n": 8,
+      "slug": "viz",
+      "name": "Data Viz & Reporting",
+      "weight_hours": 90,
+      "keywords": ["Excel", "Tableau", "Power BI", "visualization", "reporting"],
+      "tools": ["Excel", "Tableau", "Power BI"],
+      "evidence": "Claimed (honestly shown)"
+    },
+    {
+      "n": 9,
+      "slug": "aptitude",
+      "name": "Aptitude",
+      "weight_hours": 60,
+      "keywords": ["practice sheets", "mocks", "aptitude", "score"],
+      "tools": ["Practice sheets", "mocks"],
+      "evidence": "Claimed"
+    },
+    {
+      "n": 10,
+      "slug": "comm",
+      "name": "Effective Communication",
+      "weight_hours": 60,
+      "keywords": ["presentations", "GD notes", "communication", "markdown"],
+      "tools": ["Presentations", "GD notes"],
+      "evidence": "Activity only"
+    },
+    {
+      "n": 11,
+      "slug": "project",
+      "name": "Project (Capstone)",
+      "weight_hours": 180,
+      "keywords": ["GitHub repo", "design docs", "code", "capstone", "demo"],
+      "tools": ["GitHub repo", "design docs", "code"],
+      "evidence": "Proof (commits + demos)"
+    }
+  ]
+}
