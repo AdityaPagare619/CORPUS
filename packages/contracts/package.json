@@ -1,8 +1,25 @@
 {
   "name": "@corpus/contracts",
   "version": "0.0.0",
-  "description": "Shared contracts (Zod schemas + NormalizedItem) for CORPUS.",
+  "description": "Shared contracts (Zod schemas + inferred types) for CORPUS. Zero runtime deps beyond zod.",
   "license": "MIT",
   "type": "module",
-  "private": true
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
 }

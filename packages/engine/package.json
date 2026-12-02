@@ -1,0 +1,28 @@
+{
+  "name": "@corpus/engine",
+  "version": "0.0.0",
+  "description": "Pure, zero-I/O TypeScript core of CORPUS. Runs identically in Node, Deno Edge Functions, the browser DemoPort, and vitest + fast-check.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest --run --passWithNoTests"
+  },
+  "dependencies": {
+    "@corpus/contracts": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5",
+    "fast-check": "^4.0.1"
+  }
+}

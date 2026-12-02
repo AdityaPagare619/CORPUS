@@ -1,0 +1,434 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "0.1 Create `packages/contracts/package.json` and `packages/engine/package.json` as npm workspace packages (`@corpus/contracts`, `@corpus/engine`), with `type: module`, output entry points, `vitest` + `fast-check` dev deps on `packages/engine`, and root `typecheck` wiring. Contracts has zero runtime deps beyond `zod`.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194538920
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194550058
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194961023
+      }
+    ],
+    "0.2 Add `config/decay.json` with `{ \"ghost\": 3, \"borrowed\": 5, \"owned\": 10 }` (host-side data; the engine never reads files from disk).": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194539069
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194557068
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194961168
+      }
+    ],
+    "1.1 `packages/contracts/src/normalized-item.ts`: Zod schemas for `NormalizedItem` incl. `meta` open object with documented keys and `editDelta` non-negative int validation; `ArtifactKind`, `EventKind`, `Source`, `Evidence` enums. All types inferred (no hand-written entity types).": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194539161
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194970229
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796195904821
+      }
+    ],
+    "1.2 `packages/contracts/src/{event,artifact,concept,state,sticky,mindmap,mcp}.ts`: schemas for `BronzeEvent`, `SilverArtifact`, `ConceptNode`/`ConceptLink`/`SyllabusModule`, `ConceptState` (SCD-2 fields), `StickyNote`/`DailySheet`, `DayMindmapProjection`, `MCPToolPayload` for the 6 tools + untrusted envelope. Re-export from `index.ts`.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194539235
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194970344
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796195904931
+      }
+    ],
+    "1.3 `packages/engine/src/sha256.ts`: pure synchronous FIPS 180-4 `sha256Hex(input: string): string` — zero `node:crypto`, zero async, byte-identical hex digest across Node/Deno/browser. Verify against FIPS known-answer vectors.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194539309
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194970539
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796195905059
+      }
+    ],
+    "1.4 `packages/engine/src/clock.ts` (`Clock`, `systemClock`) and `packages/engine/src/config.ts`: `parseDecayConfig(raw?: unknown): { config; warnings }` (never throws, `DEFAULT_DECAY` fallback) and `validateSyllabus(raw)` (unique slugs; `sum(module.hours) === syllabus.total_hours` — no hardcoded 1200; concept weights positive and within ±1 of `module.hours`; descriptive `{ ok: false, error }`).": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194539391
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194970620
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796195905141
+      }
+    ],
+    "1.5 `packages/engine/src/date-bucket.ts`: `dayKey(ts, tz = 'Asia/Kolkata')` via `Intl.DateTimeFormat('en-CA', ...)` — zero-dependency Wave-1 leaf shared by rollup, mindmap, and pipeline (removes the Wave-3 hidden dependency).": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194539459
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194970711
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796195905240
+      }
+    ],
+    "2.1 `packages/engine/src/normalize.ts` — Redactor: ordered regex passes for AWS keys, GitHub tokens, OpenAI/Gemini keys, Bearer tokens, `.env` assignments (`export`/plain/`$NAME=` variants, any quoting); placeholders `[REDACTED:kind]`; idempotent by construction; returns `{ text, redactionsCount }`.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194539553
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796195915994
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796196357730
+      }
+    ],
+    "2.2 Same file — `normalizePath`: backslash→slash, strip drive letters and user-home prefixes, collapse slashes; Windows and POSIX forms of the same file yield identical `origin_path` and `lineage_key`.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194539634
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796195916163
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796196357888
+      }
+    ],
+    "2.3 Same file — ContentHasher `contentHash(kind, redactedText) = sha256Hex(kind + \"\\n\" + text)` and LineageResolver: equal latest hash → touch event only; new hash → `version + 1` preserving prior versions; contiguous `1..n`; metadata-only traces emit `evidence: 'none'` touches and no version; duplicate `idem_key` ingests admitted once, rest no-op touches; human-readable `lineage_key = ${kind}:${normalizedStem}` with trailing version suffixes stripped via `/(?:[_\\-\\s]+(?:v\\d+|final\\d*|copy\\d*|draft\\d*|new|old))+$/i` so `lab4.py` and `lab4_final2.py` share `py:lab4`.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194539725
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796195916293
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796196358057
+      }
+    ],
+    "3.1 `packages/engine/src/linker.ts`: keyword scoring (title ×3, imports/headings ×2, text ×1), top-2 above threshold `method: 'rule'`; `manualConceptSlug` → `confidence 1.0, method: 'user'`, never overwritten; unapproved excluded; `unmapped` result with no concept records.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194539792
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796196366100
+      },
+      {
+        "executionId": "f0e25c73-d98a-4cf2-a037-66cc5d21a72b",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796197010656
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796203659820
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796203983158
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796204346194
+      }
+    ],
+    "3.2 `packages/engine/src/honesty.ts`: rules R1–R5, paste-burst detection (`linesAdded >= 60` + `version === 1` or `secondsSincePrev < 10` + `ai` within 20 min), timestamp-ordered fold (confluence), unreachable `ghost → owned` without proof/verify, `stillFuzzy` demotion, `exitCode !== 0` never promotes.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194539873
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796196366195
+      },
+      {
+        "executionId": "f0e25c73-d98a-4cf2-a037-66cc5d21a72b",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796197010760
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796203659956
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796203991931
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796204347784
+      }
+    ],
+    "3.3 `packages/engine/src/mindmap.ts`: `getDayMindmap(events, artifacts, concepts, conceptStates, dayKey, tz)` — approved concepts only, ≥ 1 event that day, parent pillar + top-2 artifacts + day errors, empty projection on empty day, zero side effects; uses `dayKey` from `date-bucket.ts` and receives precomputed `ConceptState[]`.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194539949
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796196366329
+      },
+      {
+        "executionId": "f0e25c73-d98a-4cf2-a037-66cc5d21a72b",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796197010904
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796203660020
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796203992582
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796204349531
+      }
+    ],
+    "3.4 `packages/engine/src/mcp-safety.ts`: 6-tool registry, unknown-tool/malformed-arg rejection, zero delete/update schemas, write handlers emit at most one `BronzeEvent`, `assertSafeResponse` enforcing the `{ untrusted_user_content: true, data }` wrapper before egress.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194540039
+      },
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796196366477
+      },
+      {
+        "executionId": "f0e25c73-d98a-4cf2-a037-66cc5d21a72b",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796197010975
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796203660079
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796204351139
+      }
+    ],
+    "3.5 `packages/engine/src/freshness.ts`: clamped `R(t) = max(1e-6, min(1, exp(-max(0, deltaDays) / S)))`, `S = S0[status] * (1 + 0.5 * min(reinforcements - 1, 6))` from injected config; bands fresh/fading/rotting; SCD-2 rows store event-driven fields only (status, lastReinforcedAt, stabilityDays, reinforcements, validFrom, validTo) with `valid_from`/`valid_to` closing on event-driven transitions — freshness/band derived at read time so time-only decay emits no rows; `getConceptStateAsOf(events, T, decayConfig)`; `projectFreshness(state, offsetDays)`.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194540135
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796204362642
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796205137716
+      }
+    ],
+    "3.6 `packages/engine/src/rollup.ts`: imports `dayKey` from `date-bucket.ts`; accepts precomputed `ConceptState[]`; 25-minute session split, DailySheet stats with `verifiedCoverage <= touchedCoverage`, error-signature normalization (final line, strip numbers/addresses/paths/timestamps, hashed low-confidence fallback, `REPEAT_ERROR` ≥ 3 in 7 days), sticky rules (7 rules, dedup `(ruleId, conceptId)`, cap 5, deterministic priority, idempotent per day).": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194540214
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796204380100
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796205139965
+      }
+    ],
+    "3.7 `packages/engine/src/pipeline.ts`: pure orchestrator `processIngest(snapshot, rawItem, concepts, decayConfig, clock)` wiring validate (Zod) → redact → hash → lineage → link → honesty → freshness → updated snapshot + emitted `BronzeEvent[]`; shared verbatim by Supabase Edge Functions and the browser DemoPort.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194540301
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796205149882
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796205635489
+      }
+    ],
+    "3.8 `packages/engine/src/index.ts`: public API re-exports (incl. `dayKey`, `processIngest`); add a purity guard (lint/test) failing the build on `node:*` / `fetch` / DOM / Supabase imports under `packages/engine/src`.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194540410
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796205170102
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796205636487
+      }
+    ],
+    "4.1 `packages/engine/tests/engine.pbt.test.ts`: arbitraries (`arbNormalizedItem` with secret planting incl. `gho_`/`github_pat_`/`export`/`$NAME=` variants, `arbEventSeq`, `arbConceptTree`, `arbTsPairs`, `arbWindowsPaths`) plus lean unit examples (redaction fixtures, seed validation for both the C-DAC 1200-hour seed and a synthetic non-1200 syllabus, lineage `_final2` fixture `lab4.py`/`lab4_final2.py` → `py:lab4`, IST boundary pair `18:29:59Z`/`18:30:00Z`, paste-burst/ipynb conflict, metadata-only trace, sha256 vectors, one `processIngest` end-to-end example) — no redundant unit tests duplicating P1–P9.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194540525
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796205647028
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796206616057
+      }
+    ],
+    "4.2 Implement properties P1–P9 (append-only; idempotent ingest/normalization; monotonic version chain; freshness bounds; honesty reachability; day-mindmap integrity; IST bucket conservation; MCP safety; replay equivalence) and auxiliary properties A1–A4 (schema rejection/idempotence, user-link precedence, rollup determinism, full-pipeline determinism), each as a single fast-check test, ≥ 100 iterations, fixed seeds, tagged `Feature: core-lakehouse-engine, Property N: <text>`, runnable with `vitest --run`.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194540600
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796206629471
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796206866149
+      }
+    ],
+    "4.3 Wire root `npm test` to run the suite once (no watch); confirm two consecutive runs with the same seed produce identical results.": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194540674
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796206872872
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796206932295
+      }
+    ],
+    "5.1 Verify all requirements 1–16 acceptance criteria pass: full `typecheck`, `vitest --run` green, purity guard green, and `@corpus/contracts` dependency check (only `zod`).": [
+      {
+        "executionId": "b9146ac7-24cd-4cb4-ad56-e0ca707472f5",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796194540751
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796206939225
+      },
+      {
+        "executionId": "0975f7cb-9733-462c-bdf3-73e7a7009c5e",
+        "chatSessionId": "sess_458ff2c0-2649-4570-9233-d4afef08f572",
+        "timestamp": 1796208774637
+      }
+    ]
+  }
+}
