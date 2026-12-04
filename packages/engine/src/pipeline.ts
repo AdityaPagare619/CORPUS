@@ -14,12 +14,12 @@ import {
   type NormalizedItem,
   type SilverArtifact,
 } from '@corpus/contracts';
-import type { DecayConfig } from './config.js';
-import type { Clock } from './clock.js';
-import { redact, normalizePath, ingest, type LineageContext } from './normalize.js';
-import { linkConcepts, isUnmapped } from './linker.js';
-import { evalBatch } from './honesty.js';
-import { getConceptStateAsOf } from './freshness.js';
+import type { DecayConfig } from './config.ts';
+import type { Clock } from './clock.ts';
+import { redact, normalizePath, ingest, type LineageContext } from './normalize.ts';
+import { linkConcepts, isUnmapped } from './linker.ts';
+import { evalBatch } from './honesty.ts';
+import { getConceptStateAsOf } from './freshness.ts';
 
 // ---------------------------------------------------------------------------
 // EngineSnapshot

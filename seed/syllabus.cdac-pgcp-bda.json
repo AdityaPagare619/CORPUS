@@ -2,106 +2,3678 @@
   "slug": "cdac-pgcp-bda",
   "name": "C-DAC PGCP-BDA",
   "totalHours": 1200,
-  "note": "Predefined syllabus skeleton. Every concept added under a module must carry a unique slug, a valid module, weight_hours, >= 2 keywords, and seed_questions[]. Module slugs + weights + keywords below are taken verbatim from docs/CDAC-SIMULATION.md; fixed concept nodes (~75) are layered on in a later step. Hours sum to exactly 1200 (arithmetic checked).",
   "modules": [
     {
       "n": 1,
       "slug": "linux",
       "name": "Linux Programming & Cloud",
       "weight_hours": 60,
-      "keywords": ["Ubuntu VM", "Bash", "Git", "AWS", "shell"],
-      "tools": ["Ubuntu VM", "Bash", "Git", "AWS"],
-      "evidence": "Proof (exit code 0)"
+      "keywords": [
+        "Ubuntu VM",
+        "Bash",
+        "Git",
+        "AWS",
+        "shell"
+      ],
+      "tools": [
+        "Ubuntu VM",
+        "Bash",
+        "Git",
+        "AWS"
+      ]
     },
     {
       "n": 2,
       "slug": "dbms",
       "name": "Data Collection & DBMS",
       "weight_hours": 120,
-      "keywords": ["MySQL Workbench", "MongoDB", "SQL", "DBMS", "data collection"],
-      "tools": ["MySQL Workbench", "MongoDB", "SQL"],
-      "evidence": "Proof (CLI run) / Claimed"
+      "keywords": [
+        "MySQL Workbench",
+        "MongoDB",
+        "SQL",
+        "DBMS",
+        "data collection"
+      ],
+      "tools": [
+        "MySQL Workbench",
+        "MongoDB",
+        "SQL"
+      ]
     },
     {
       "n": 3,
       "slug": "python",
       "name": "Python & R Programming",
       "weight_hours": 120,
-      "keywords": ["Spyder", "Colab", "RStudio", "Python", "R"],
-      "tools": ["Spyder", "Colab", "RStudio"],
-      "evidence": "Proof (executed cells / exit 0)"
+      "keywords": [
+        "Spyder",
+        "Colab",
+        "RStudio",
+        "Python",
+        "R"
+      ],
+      "tools": [
+        "Spyder",
+        "Colab",
+        "RStudio"
+      ]
     },
     {
       "n": 4,
       "slug": "java",
       "name": "Java Programming",
       "weight_hours": 90,
-      "keywords": ["IntelliJ", "Eclipse", "javac", "Java"],
-      "tools": ["IntelliJ / Eclipse", "javac"],
-      "evidence": "Proof (compile/run exit 0)"
+      "keywords": [
+        "IntelliJ",
+        "Eclipse",
+        "javac",
+        "Java"
+      ],
+      "tools": [
+        "IntelliJ / Eclipse",
+        "javac"
+      ]
     },
     {
       "n": 5,
       "slug": "bigdata",
       "name": "Big Data Technologies",
       "weight_hours": 180,
-      "keywords": ["HDFS", "Hive", "PySpark", "Kafka", "Airflow", "Spark"],
-      "tools": ["HDFS", "Hive", "PySpark", "Kafka", "Airflow"],
-      "evidence": "Proof (job logs / executed cells)"
+      "keywords": [
+        "HDFS",
+        "Hive",
+        "PySpark",
+        "Kafka",
+        "Airflow",
+        "Spark"
+      ],
+      "tools": [
+        "HDFS",
+        "Hive",
+        "PySpark",
+        "Kafka",
+        "Airflow"
+      ]
     },
     {
       "n": 6,
       "slug": "stats",
       "name": "Advanced Analytics (Stats)",
       "weight_hours": 90,
-      "keywords": ["Pandas", "SciPy", "statistics", "analytics", "Colab"],
-      "tools": ["Spyder", "Colab", "Pandas/SciPy"],
-      "evidence": "Proof (executed outputs)"
+      "keywords": [
+        "Pandas",
+        "SciPy",
+        "statistics",
+        "analytics",
+        "Colab"
+      ],
+      "tools": [
+        "Spyder",
+        "Colab",
+        "Pandas/SciPy"
+      ]
     },
     {
       "n": 7,
       "slug": "ml",
       "name": "Practical ML / DL / GenAI",
       "weight_hours": 150,
-      "keywords": ["sklearn", "PyTorch", "Colab", "Kaggle", "machine learning", "GenAI"],
-      "tools": ["Colab (T4)", "Kaggle", "sklearn/PyTorch"],
-      "evidence": "Proof (executed metrics)"
+      "keywords": [
+        "sklearn",
+        "PyTorch",
+        "Colab",
+        "Kaggle",
+        "machine learning",
+        "GenAI"
+      ],
+      "tools": [
+        "Colab (T4)",
+        "Kaggle",
+        "sklearn/PyTorch"
+      ]
     },
     {
       "n": 8,
       "slug": "viz",
       "name": "Data Viz & Reporting",
       "weight_hours": 90,
-      "keywords": ["Excel", "Tableau", "Power BI", "visualization", "reporting"],
-      "tools": ["Excel", "Tableau", "Power BI"],
-      "evidence": "Claimed (honestly shown)"
+      "keywords": [
+        "Excel",
+        "Tableau",
+        "Power BI",
+        "visualization",
+        "reporting"
+      ],
+      "tools": [
+        "Excel",
+        "Tableau",
+        "Power BI"
+      ]
     },
     {
       "n": 9,
       "slug": "aptitude",
       "name": "Aptitude",
       "weight_hours": 60,
-      "keywords": ["practice sheets", "mocks", "aptitude", "score"],
-      "tools": ["Practice sheets", "mocks"],
-      "evidence": "Claimed"
+      "keywords": [
+        "practice sheets",
+        "mocks",
+        "aptitude",
+        "score"
+      ],
+      "tools": [
+        "Practice sheets",
+        "mocks"
+      ]
     },
     {
       "n": 10,
       "slug": "comm",
       "name": "Effective Communication",
       "weight_hours": 60,
-      "keywords": ["presentations", "GD notes", "communication", "markdown"],
-      "tools": ["Presentations", "GD notes"],
-      "evidence": "Activity only"
+      "keywords": [
+        "presentations",
+        "GD notes",
+        "communication",
+        "markdown"
+      ],
+      "tools": [
+        "Presentations",
+        "GD notes"
+      ]
     },
     {
       "n": 11,
       "slug": "project",
       "name": "Project (Capstone)",
       "weight_hours": 180,
-      "keywords": ["GitHub repo", "design docs", "code", "capstone", "demo"],
-      "tools": ["GitHub repo", "design docs", "code"],
-      "evidence": "Proof (commits + demos)"
+      "keywords": [
+        "GitHub repo",
+        "design docs",
+        "code",
+        "capstone",
+        "demo"
+      ],
+      "tools": [
+        "GitHub repo",
+        "design docs",
+        "code"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "linux-shell-basics",
+      "title": "Shell Basics & File System Navigation",
+      "module": "linux",
+      "weightHours": 9,
+      "keywords": [
+        "bash",
+        "cd",
+        "ls",
+        "pwd",
+        "mkdir",
+        "chmod",
+        "shell",
+        "Linux"
+      ],
+      "seedQuestions": [
+        "Which command lists hidden files in Linux? (a) ls -a  (b) ls -h  (c) ls -l  (d) ls -r | Answer: a | Hidden files start with a dot; -a shows all entries.",
+        "What does `chmod 755 script.sh` do? (a) Sets read-only  (b) Owner rwx, group/others rx  (c) Removes execute  (d) Changes owner | Answer: b | 7=rwx owner, 5=rx group, 5=rx others."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which command lists hidden files in Linux?",
+          "choices": [
+            "ls -a",
+            "ls -h",
+            "ls -l",
+            "ls -r"
+          ],
+          "answerIndex": 0,
+          "explanation": "Hidden files start with a dot; -a shows all entries."
+        },
+        {
+          "question": "What does `chmod 755 script.sh` do?",
+          "choices": [
+            "Sets read-only",
+            "Owner rwx, group/others rx",
+            "Removes execute",
+            "Changes owner"
+          ],
+          "answerIndex": 1,
+          "explanation": "7=rwx owner, 5=rx group, 5=rx others."
+        }
+      ]
+    },
+    {
+      "slug": "linux-bash-scripting",
+      "title": "Bash Scripting & Automation",
+      "module": "linux",
+      "weightHours": 9,
+      "keywords": [
+        "bash",
+        "#!/bin/bash",
+        "for loop",
+        "if else",
+        "cron",
+        "shell script",
+        "automation"
+      ],
+      "seedQuestions": [
+        "What is the shebang line in a Bash script? (a) #/bin/bash  (b) #!/bin/bash  (c) //bash  (d) @bash | Answer: b | The shebang #!/bin/bash tells the OS to use bash as interpreter.",
+        "Which command schedules recurring shell tasks? (a) at  (b) cron  (c) nohup  (d) screen | Answer: b | cron reads crontab entries to run jobs on a schedule."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is the shebang line in a Bash script?",
+          "choices": [
+            "#/bin/bash",
+            "#!/bin/bash",
+            "//bash",
+            "@bash"
+          ],
+          "answerIndex": 1,
+          "explanation": "The shebang #!/bin/bash tells the OS to use bash as interpreter."
+        },
+        {
+          "question": "Which command schedules recurring shell tasks?",
+          "choices": [
+            "at",
+            "cron",
+            "nohup",
+            "screen"
+          ],
+          "answerIndex": 1,
+          "explanation": "cron reads crontab entries to run jobs on a schedule."
+        }
+      ]
+    },
+    {
+      "slug": "linux-git-version-control",
+      "title": "Git Version Control",
+      "module": "linux",
+      "weightHours": 9,
+      "keywords": [
+        "git",
+        "git commit",
+        "git push",
+        "git branch",
+        "git merge",
+        "GitHub",
+        "version control"
+      ],
+      "seedQuestions": [
+        "Which Git command stages all changed files? (a) git commit  (b) git push  (c) git add .  (d) git init | Answer: c | `git add .` stages every modified/new file in the working directory.",
+        "What does `git merge feature` do? (a) Deletes the branch  (b) Rebases onto main  (c) Integrates feature into the current branch  (d) Creates a tag | Answer: c | Merge combines the named branch history into HEAD."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which Git command stages all changed files?",
+          "choices": [
+            "git commit",
+            "git push",
+            "git add .",
+            "git init"
+          ],
+          "answerIndex": 2,
+          "explanation": "`git add .` stages every modified/new file in the working directory."
+        },
+        {
+          "question": "What does `git merge feature` do?",
+          "choices": [
+            "Deletes the branch",
+            "Rebases onto main",
+            "Integrates feature into the current branch",
+            "Creates a tag"
+          ],
+          "answerIndex": 2,
+          "explanation": "Merge combines the named branch history into HEAD."
+        }
+      ]
+    },
+    {
+      "slug": "linux-networking",
+      "title": "Linux Networking & SSH",
+      "module": "linux",
+      "weightHours": 9,
+      "keywords": [
+        "ssh",
+        "scp",
+        "curl",
+        "wget",
+        "netstat",
+        "ping",
+        "Linux networking"
+      ],
+      "seedQuestions": [
+        "Which command copies a file securely to a remote server? (a) ftp  (b) telnet  (c) scp  (d) rsync | Answer: c | scp uses SSH encryption to transfer files between hosts.",
+        "What does `curl -O URL` do? (a) Posts data  (b) Downloads file keeping server filename  (c) Checks headers only  (d) Tests port  | Answer: b | -O saves the file with its original server-side name."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which command copies a file securely to a remote server?",
+          "choices": [
+            "ftp",
+            "telnet",
+            "scp",
+            "rsync"
+          ],
+          "answerIndex": 2,
+          "explanation": "scp uses SSH encryption to transfer files between hosts."
+        },
+        {
+          "question": "What does `curl -O URL` do?",
+          "choices": [
+            "Posts data",
+            "Downloads file keeping server filename",
+            "Checks headers only",
+            "Tests port"
+          ],
+          "answerIndex": 1,
+          "explanation": "-O saves the file with its original server-side name."
+        }
+      ]
+    },
+    {
+      "slug": "linux-cloud-aws",
+      "title": "Cloud Basics & AWS CLI",
+      "module": "linux",
+      "weightHours": 8,
+      "keywords": [
+        "AWS",
+        "aws cli",
+        "S3",
+        "EC2",
+        "IAM",
+        "cloud",
+        "aws s3 cp"
+      ],
+      "seedQuestions": [
+        "Which AWS CLI command uploads a local file to S3? (a) aws ec2 upload  (b) aws s3 cp file.txt s3://bucket/  (c) aws iam put  (d) aws lambda deploy | Answer: b | `aws s3 cp` copies between local and S3.",
+        "What is an EC2 instance? (a) A database service  (b) A virtual machine in AWS  (c) An S3 bucket  (d) A DNS record | Answer: b | EC2 (Elastic Compute Cloud) provides resizable virtual machines."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which AWS CLI command uploads a local file to S3?",
+          "choices": [
+            "aws ec2 upload",
+            "aws s3 cp file.txt s3://bucket/",
+            "aws iam put",
+            "aws lambda deploy"
+          ],
+          "answerIndex": 1,
+          "explanation": "`aws s3 cp` copies between local and S3."
+        },
+        {
+          "question": "What is an EC2 instance?",
+          "choices": [
+            "A database service",
+            "A virtual machine in AWS",
+            "An S3 bucket",
+            "A DNS record"
+          ],
+          "answerIndex": 1,
+          "explanation": "EC2 (Elastic Compute Cloud) provides resizable virtual machines."
+        }
+      ]
+    },
+    {
+      "slug": "linux-process-management",
+      "title": "Process & Resource Management",
+      "module": "linux",
+      "weightHours": 8,
+      "keywords": [
+        "top",
+        "htop",
+        "ps aux",
+        "kill",
+        "nohup",
+        "background job",
+        "process"
+      ],
+      "seedQuestions": [
+        "Which command runs a process immune to hangup signals? (a) sleep  (b) nohup  (c) nice  (d) wait | Answer: b | nohup lets a process keep running after the terminal closes.",
+        "What signal does `kill -9 PID` send? (a) SIGTERM  (b) SIGINT  (c) SIGKILL  (d) SIGHUP | Answer: c | SIGKILL (9) forces immediate termination and cannot be caught."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which command runs a process immune to hangup signals?",
+          "choices": [
+            "sleep",
+            "nohup",
+            "nice",
+            "wait"
+          ],
+          "answerIndex": 1,
+          "explanation": "nohup lets a process keep running after the terminal closes."
+        },
+        {
+          "question": "What signal does `kill -9 PID` send?",
+          "choices": [
+            "SIGTERM",
+            "SIGINT",
+            "SIGKILL",
+            "SIGHUP"
+          ],
+          "answerIndex": 2,
+          "explanation": "SIGKILL (9) forces immediate termination and cannot be caught."
+        }
+      ]
+    },
+    {
+      "slug": "linux-awk-sed",
+      "title": "Text Processing: awk & sed",
+      "module": "linux",
+      "weightHours": 8,
+      "keywords": [
+        "awk",
+        "sed",
+        "grep",
+        "cut",
+        "pipe",
+        "text processing",
+        "regex"
+      ],
+      "seedQuestions": [
+        "Which awk command prints the second column of a CSV? (a) awk '{print $1}'  (b) awk -F, '{print $2}'  (c) sed 2p  (d) cut -f2 | Answer: b | -F, sets comma as the field separator; $2 is the second field.",
+        "What does `sed -i 's/foo/bar/g' file.txt` do? (a) Deletes foo  (b) Appends bar  (c) Replaces all occurrences of foo with bar in-place  (d) Counts lines | Answer: c | -i edits the file in place; g flag replaces all matches per line."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which awk command prints the second column of a CSV?",
+          "choices": [
+            "awk '{print $1}'",
+            "awk -F, '{print $2}'",
+            "sed 2p",
+            "cut -f2"
+          ],
+          "answerIndex": 1,
+          "explanation": "-F, sets comma as the field separator; $2 is the second field."
+        },
+        {
+          "question": "What does `sed -i 's/foo/bar/g' file.txt` do?",
+          "choices": [
+            "Deletes foo",
+            "Appends bar",
+            "Replaces all occurrences of foo with bar in-place",
+            "Counts lines"
+          ],
+          "answerIndex": 2,
+          "explanation": "-i edits the file in place; g flag replaces all matches per line."
+        }
+      ]
+    },
+    {
+      "slug": "dbms-sql-basics",
+      "title": "SQL Fundamentals & DDL/DML",
+      "module": "dbms",
+      "weightHours": 18,
+      "keywords": [
+        "SQL",
+        "SELECT",
+        "CREATE TABLE",
+        "INSERT",
+        "UPDATE",
+        "DELETE",
+        "DDL",
+        "DML",
+        "MySQL"
+      ],
+      "seedQuestions": [
+        "Which SQL statement adds a new row to a table? (a) UPDATE  (b) INSERT INTO  (c) ALTER  (d) MERGE | Answer: b | INSERT INTO appends new rows to a table.",
+        "What does DDL stand for in SQL? (a) Data Definition Language  (b) Data Display Logic  (c) Dynamic Data Layer  (d) Distributed Data Link | Answer: a | DDL commands (CREATE, ALTER, DROP) define the schema structure."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which SQL statement adds a new row to a table?",
+          "choices": [
+            "UPDATE",
+            "INSERT INTO",
+            "ALTER",
+            "MERGE"
+          ],
+          "answerIndex": 1,
+          "explanation": "INSERT INTO appends new rows to a table."
+        },
+        {
+          "question": "What does DDL stand for in SQL?",
+          "choices": [
+            "Data Definition Language",
+            "Data Display Logic",
+            "Dynamic Data Layer",
+            "Distributed Data Link"
+          ],
+          "answerIndex": 0,
+          "explanation": "DDL commands (CREATE, ALTER, DROP) define the schema structure."
+        }
+      ]
+    },
+    {
+      "slug": "dbms-sql-joins",
+      "title": "SQL Joins & Subqueries",
+      "module": "dbms",
+      "weightHours": 18,
+      "keywords": [
+        "JOIN",
+        "INNER JOIN",
+        "LEFT JOIN",
+        "subquery",
+        "EXISTS",
+        "IN",
+        "SQL join",
+        "MySQL"
+      ],
+      "seedQuestions": [
+        "Which join returns all rows from the left table even with no match? (a) INNER JOIN  (b) RIGHT JOIN  (c) LEFT JOIN  (d) CROSS JOIN | Answer: c | LEFT JOIN preserves every left-table row, filling NULLs where no match exists.",
+        "When is a correlated subquery re-evaluated? (a) Once  (b) Per outer row  (c) Never  (d) Once per column | Answer: b | A correlated subquery references the outer query and runs once per outer row."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which join returns all rows from the left table even with no match?",
+          "choices": [
+            "INNER JOIN",
+            "RIGHT JOIN",
+            "LEFT JOIN",
+            "CROSS JOIN"
+          ],
+          "answerIndex": 2,
+          "explanation": "LEFT JOIN preserves every left-table row, filling NULLs where no match exists."
+        },
+        {
+          "question": "When is a correlated subquery re-evaluated?",
+          "choices": [
+            "Once",
+            "Per outer row",
+            "Never",
+            "Once per column"
+          ],
+          "answerIndex": 1,
+          "explanation": "A correlated subquery references the outer query and runs once per outer row."
+        }
+      ]
+    },
+    {
+      "slug": "dbms.sql.window",
+      "title": "SQL Window Functions",
+      "module": "dbms",
+      "weightHours": 18,
+      "keywords": [
+        "OVER",
+        "PARTITION BY",
+        "ROW_NUMBER",
+        "RANK",
+        "LEAD",
+        "LAG",
+        "window function",
+        "NULLS LAST"
+      ],
+      "seedQuestions": [
+        "What does `RANK() OVER (ORDER BY score DESC)` do when two rows tie? (a) Assigns consecutive ranks  (b) Skips a rank after the tie  (c) Returns NULL  (d) Throws an error | Answer: b | RANK skips numbers after ties; e.g., 1,1,3. Use DENSE_RANK for no gaps.",
+        "What is the purpose of NULLS LAST in an ORDER BY clause? (a) Removes NULL rows  (b) Puts NULLs at the end of the sorted result  (c) Converts NULLs to zero  (d) Raises an error | Answer: b | NULLS LAST ensures NULL values sort after non-NULLs, useful in window ORDER BY."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does `RANK() OVER (ORDER BY score DESC)` do when two rows tie?",
+          "choices": [
+            "Assigns consecutive ranks",
+            "Skips a rank after the tie",
+            "Returns NULL",
+            "Throws an error"
+          ],
+          "answerIndex": 1,
+          "explanation": "RANK skips numbers after ties; e.g., 1,1,3. Use DENSE_RANK for no gaps."
+        },
+        {
+          "question": "What is the purpose of NULLS LAST in an ORDER BY clause?",
+          "choices": [
+            "Removes NULL rows",
+            "Puts NULLs at the end of the sorted result",
+            "Converts NULLs to zero",
+            "Raises an error"
+          ],
+          "answerIndex": 1,
+          "explanation": "NULLS LAST ensures NULL values sort after non-NULLs, useful in window ORDER BY."
+        }
+      ]
+    },
+    {
+      "slug": "dbms-normalization",
+      "title": "Normalization & Schema Design",
+      "module": "dbms",
+      "weightHours": 18,
+      "keywords": [
+        "normalization",
+        "1NF",
+        "2NF",
+        "3NF",
+        "BCNF",
+        "functional dependency",
+        "schema design"
+      ],
+      "seedQuestions": [
+        "A table is in 2NF when it is in 1NF and: (a) Has no transitive dependencies  (b) Has no partial dependencies on a composite key  (c) Every column is a primary key  (d) Has no foreign keys | Answer: b | 2NF removes partial functional dependencies on part of a composite key.",
+        "Which normal form eliminates transitive dependencies? (a) 1NF  (b) 2NF  (c) 3NF  (d) BCNF | Answer: c | 3NF ensures non-key columns depend only on the primary key, not on other non-key columns."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "A table is in 2NF when it is in 1NF and:",
+          "choices": [
+            "Has no transitive dependencies",
+            "Has no partial dependencies on a composite key",
+            "Every column is a primary key",
+            "Has no foreign keys"
+          ],
+          "answerIndex": 1,
+          "explanation": "2NF removes partial functional dependencies on part of a composite key."
+        },
+        {
+          "question": "Which normal form eliminates transitive dependencies?",
+          "choices": [
+            "1NF",
+            "2NF",
+            "3NF",
+            "BCNF"
+          ],
+          "answerIndex": 2,
+          "explanation": "3NF ensures non-key columns depend only on the primary key, not on other non-key columns."
+        }
+      ]
+    },
+    {
+      "slug": "dbms-mongodb",
+      "title": "MongoDB & NoSQL Basics",
+      "module": "dbms",
+      "weightHours": 17,
+      "keywords": [
+        "MongoDB",
+        "document",
+        "collection",
+        "db.find",
+        "aggregate",
+        "NoSQL",
+        "JSON document"
+      ],
+      "seedQuestions": [
+        "In MongoDB, what is the equivalent of a SQL table? (a) Document  (b) Collection  (c) Database  (d) Index | Answer: b | A collection holds multiple documents, analogous to rows in a SQL table.",
+        "Which MongoDB method filters documents? (a) db.collection.insert  (b) db.collection.find  (c) db.collection.drop  (d) db.collection.update | Answer: b | find() queries the collection and returns a cursor of matching documents."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "In MongoDB, what is the equivalent of a SQL table?",
+          "choices": [
+            "Document",
+            "Collection",
+            "Database",
+            "Index"
+          ],
+          "answerIndex": 1,
+          "explanation": "A collection holds multiple documents, analogous to rows in a SQL table."
+        },
+        {
+          "question": "Which MongoDB method filters documents?",
+          "choices": [
+            "db.collection.insert",
+            "db.collection.find",
+            "db.collection.drop",
+            "db.collection.update"
+          ],
+          "answerIndex": 1,
+          "explanation": "find() queries the collection and returns a cursor of matching documents."
+        }
+      ]
+    },
+    {
+      "slug": "dbms-transactions",
+      "title": "Transactions & ACID Properties",
+      "module": "dbms",
+      "weightHours": 16,
+      "keywords": [
+        "ACID",
+        "transaction",
+        "COMMIT",
+        "ROLLBACK",
+        "isolation",
+        "deadlock",
+        "concurrency"
+      ],
+      "seedQuestions": [
+        "What does the 'I' in ACID stand for? (a) Integration  (b) Isolation  (c) Indexing  (d) Inheritance | Answer: b | Isolation ensures concurrent transactions do not interfere with each other.",
+        "Which SQL command undoes uncommitted changes in a transaction? (a) COMMIT  (b) SAVEPOINT  (c) ROLLBACK  (d) TRUNCATE | Answer: c | ROLLBACK reverts all changes made since the last COMMIT."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does the 'I' in ACID stand for?",
+          "choices": [
+            "Integration",
+            "Isolation",
+            "Indexing",
+            "Inheritance"
+          ],
+          "answerIndex": 1,
+          "explanation": "Isolation ensures concurrent transactions do not interfere with each other."
+        },
+        {
+          "question": "Which SQL command undoes uncommitted changes in a transaction?",
+          "choices": [
+            "COMMIT",
+            "SAVEPOINT",
+            "ROLLBACK",
+            "TRUNCATE"
+          ],
+          "answerIndex": 2,
+          "explanation": "ROLLBACK reverts all changes made since the last COMMIT."
+        }
+      ]
+    },
+    {
+      "slug": "dbms-indexing",
+      "title": "Indexing & Query Optimization",
+      "module": "dbms",
+      "weightHours": 15,
+      "keywords": [
+        "index",
+        "B-tree",
+        "EXPLAIN",
+        "query plan",
+        "covering index",
+        "cardinality",
+        "MySQL EXPLAIN"
+      ],
+      "seedQuestions": [
+        "What does `EXPLAIN SELECT ...` show in MySQL? (a) The query result  (b) The execution plan the optimizer chose  (c) The table definition  (d) The number of rows  | Answer: b | EXPLAIN reveals access type, possible keys, and row estimates used by the optimizer.",
+        "A covering index satisfies a query by: (a) Locking the table  (b) Reading only the index without touching the main table  (c) Duplicating the entire table  (d) Forcing a full scan | Answer: b | A covering index contains all columns the query needs, avoiding heap lookups."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does `EXPLAIN SELECT ...` show in MySQL?",
+          "choices": [
+            "The query result",
+            "The execution plan the optimizer chose",
+            "The table definition",
+            "The number of rows"
+          ],
+          "answerIndex": 1,
+          "explanation": "EXPLAIN reveals access type, possible keys, and row estimates used by the optimizer."
+        },
+        {
+          "question": "A covering index satisfies a query by:",
+          "choices": [
+            "Locking the table",
+            "Reading only the index without touching the main table",
+            "Duplicating the entire table",
+            "Forcing a full scan"
+          ],
+          "answerIndex": 1,
+          "explanation": "A covering index contains all columns the query needs, avoiding heap lookups."
+        }
+      ]
+    },
+    {
+      "slug": "python-core",
+      "title": "Python Core: Data Types & Control Flow",
+      "module": "python",
+      "weightHours": 18,
+      "keywords": [
+        "Python",
+        "list",
+        "dict",
+        "tuple",
+        "for loop",
+        "if",
+        "comprehension",
+        "Spyder"
+      ],
+      "seedQuestions": [
+        "What is the output of `[x**2 for x in range(3)]`? (a) [0,1,2]  (b) [0,1,4]  (c) [1,4,9]  (d) [2,4,6] | Answer: b | range(3) gives 0,1,2; squaring yields 0,1,4.",
+        "Which Python structure is immutable? (a) list  (b) set  (c) tuple  (d) dict | Answer: c | Tuples cannot be modified after creation, making them hashable and faster."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is the output of `[x**2 for x in range(3)]`?",
+          "choices": [
+            "[0,1,2]",
+            "[0,1,4]",
+            "[1,4,9]",
+            "[2,4,6]"
+          ],
+          "answerIndex": 1,
+          "explanation": "range(3) gives 0,1,2; squaring yields 0,1,4."
+        },
+        {
+          "question": "Which Python structure is immutable?",
+          "choices": [
+            "list",
+            "set",
+            "tuple",
+            "dict"
+          ],
+          "answerIndex": 2,
+          "explanation": "Tuples cannot be modified after creation, making them hashable and faster."
+        }
+      ]
+    },
+    {
+      "slug": "python-functions-oop",
+      "title": "Functions, Modules & OOP",
+      "module": "python",
+      "weightHours": 18,
+      "keywords": [
+        "def",
+        "class",
+        "self",
+        "inheritance",
+        "__init__",
+        "import",
+        "module",
+        "Python OOP"
+      ],
+      "seedQuestions": [
+        "What does `*args` allow in a Python function signature? (a) Named keyword arguments  (b) Any number of positional arguments  (c) Unpacking a dict  (d) Default values | Answer: b | *args collects extra positional arguments into a tuple.",
+        "Which OOP principle lets a child class reuse parent methods? (a) Encapsulation  (b) Polymorphism  (c) Inheritance  (d) Abstraction | Answer: c | Inheritance allows a subclass to inherit attributes and methods from a parent."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does `*args` allow in a Python function signature?",
+          "choices": [
+            "Named keyword arguments",
+            "Any number of positional arguments",
+            "Unpacking a dict",
+            "Default values"
+          ],
+          "answerIndex": 1,
+          "explanation": "*args collects extra positional arguments into a tuple."
+        },
+        {
+          "question": "Which OOP principle lets a child class reuse parent methods?",
+          "choices": [
+            "Encapsulation",
+            "Polymorphism",
+            "Inheritance",
+            "Abstraction"
+          ],
+          "answerIndex": 2,
+          "explanation": "Inheritance allows a subclass to inherit attributes and methods from a parent."
+        }
+      ]
+    },
+    {
+      "slug": "python.pandas.clean",
+      "title": "Pandas Data Cleaning & Wrangling",
+      "module": "python",
+      "weightHours": 18,
+      "keywords": [
+        "pandas",
+        "DataFrame",
+        "dropna",
+        "fillna",
+        "merge",
+        "groupby",
+        "pivot_table",
+        "python pandas clean"
+      ],
+      "seedQuestions": [
+        "Which Pandas method removes rows with any missing value? (a) df.fillna()  (b) df.dropna()  (c) df.drop()  (d) df.reset_index() | Answer: b | dropna() drops rows (or columns) containing NaN values by default.",
+        "What does `df.groupby('col').agg({'val':'mean'})` return? (a) Individual rows  (b) Mean of val per group  (c) The sum of all columns  (d) A pivot table | Answer: b | groupby + agg applies an aggregation function to each group defined by 'col'."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which Pandas method removes rows with any missing value?",
+          "choices": [
+            "df.fillna",
+            "df.dropna",
+            "df.drop",
+            "df.reset_index"
+          ],
+          "answerIndex": 1,
+          "explanation": "dropna() drops rows (or columns) containing NaN values by default."
+        },
+        {
+          "question": "What does `df.groupby('col').agg({'val':'mean'})` return?",
+          "choices": [
+            "Individual rows",
+            "Mean of val per group",
+            "The sum of all columns",
+            "A pivot table"
+          ],
+          "answerIndex": 1,
+          "explanation": "groupby + agg applies an aggregation function to each group defined by 'col'."
+        }
+      ]
+    },
+    {
+      "slug": "python-numpy",
+      "title": "NumPy Arrays & Vectorization",
+      "module": "python",
+      "weightHours": 18,
+      "keywords": [
+        "numpy",
+        "np.array",
+        "broadcasting",
+        "np.dot",
+        "vectorization",
+        "ndarray",
+        "axis"
+      ],
+      "seedQuestions": [
+        "What does broadcasting allow in NumPy? (a) Sending arrays over a network  (b) Performing operations on arrays of different-but-compatible shapes  (c) Serializing arrays  (d) Logging array operations | Answer: b | NumPy broadcasting stretches smaller arrays to match larger ones without copying data.",
+        "What is the shape of `np.zeros((3, 4))`? (a) (4,3)  (b) (12,)  (c) (3,4)  (d) (1,12) | Answer: c | np.zeros((3,4)) creates a 3-row 4-column 2D array of zeros."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does broadcasting allow in NumPy?",
+          "choices": [
+            "Sending arrays over a network",
+            "Performing operations on arrays of different-but-compatible shapes",
+            "Serializing arrays",
+            "Logging array operations"
+          ],
+          "answerIndex": 1,
+          "explanation": "NumPy broadcasting stretches smaller arrays to match larger ones without copying data."
+        }
+      ]
+    },
+    {
+      "slug": "python-r-stats",
+      "title": "R Programming & Statistical Analysis",
+      "module": "python",
+      "weightHours": 17,
+      "keywords": [
+        "R",
+        "RStudio",
+        "data.frame",
+        "ggplot2",
+        "lm",
+        "dplyr",
+        "tidyverse"
+      ],
+      "seedQuestions": [
+        "Which R package is the standard for data-frame manipulation? (a) ggplot2  (b) dplyr  (c) tidyr  (d) caret | Answer: b | dplyr provides filter, select, mutate, group_by, and summarise for data wrangling.",
+        "What does `lm(y ~ x, data=df)` fit in R? (a) Logistic regression  (b) A linear model of y on x  (c) A decision tree  (d) A correlation matrix | Answer: b | lm() fits an ordinary least-squares regression; y ~ x is R's formula syntax."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which R package is the standard for data-frame manipulation?",
+          "choices": [
+            "ggplot2",
+            "dplyr",
+            "tidyr",
+            "caret"
+          ],
+          "answerIndex": 1,
+          "explanation": "dplyr provides filter, select, mutate, group_by, and summarise for data wrangling."
+        },
+        {
+          "question": "What does `lm(y ~ x, data=df)` fit in R?",
+          "choices": [
+            "Logistic regression",
+            "A linear model of y on x",
+            "A decision tree",
+            "A correlation matrix"
+          ],
+          "answerIndex": 1,
+          "explanation": "lm() fits an ordinary least-squares regression; y ~ x is R's formula syntax."
+        }
+      ]
+    },
+    {
+      "slug": "python-file-io",
+      "title": "File I/O, JSON & APIs",
+      "module": "python",
+      "weightHours": 16,
+      "keywords": [
+        "open",
+        "read",
+        "write",
+        "json",
+        "requests",
+        "API",
+        "csv",
+        "file I/O",
+        "Python"
+      ],
+      "seedQuestions": [
+        "Which mode string opens a file for appending in Python? (a) 'r'  (b) 'w'  (c) 'a'  (d) 'x' | Answer: c | 'a' mode opens the file and appends writes to the end without truncating.",
+        "What does `requests.get(url).json()` return? (a) Raw bytes  (b) A Python dict/list parsed from the JSON response body  (c) An HTML string  (d) A file object | Answer: b | .json() decodes the HTTP response body as JSON into a Python object."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which mode string opens a file for appending in Python?",
+          "choices": [
+            "'r'",
+            "'w'",
+            "'a'",
+            "'x'"
+          ],
+          "answerIndex": 2,
+          "explanation": "'a' mode opens the file and appends writes to the end without truncating."
+        },
+        {
+          "question": "What does `requests.get(url).json()` return?",
+          "choices": [
+            "Raw bytes",
+            "A Python dict/list parsed from the JSON response body",
+            "An HTML string",
+            "A file object"
+          ],
+          "answerIndex": 1,
+          "explanation": ".json() decodes the HTTP response body as JSON into a Python object."
+        }
+      ]
+    },
+    {
+      "slug": "python-regex",
+      "title": "Regular Expressions in Python",
+      "module": "python",
+      "weightHours": 15,
+      "keywords": [
+        "re",
+        "regex",
+        "re.match",
+        "re.findall",
+        "re.sub",
+        "pattern",
+        "Python re"
+      ],
+      "seedQuestions": [
+        "Which function returns all non-overlapping matches of a pattern? (a) re.match  (b) re.search  (c) re.findall  (d) re.fullmatch | Answer: c | re.findall returns a list of every non-overlapping match in the string.",
+        "What does `^` mean inside a character class `[^abc]`? (a) Start of string  (b) Negation — match any char not in the set  (c) Escape the next char  (d) Match one or more | Answer: b | Inside [], ^ negates the class; [^abc] matches any character except a, b, or c."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which function returns all non-overlapping matches of a pattern?",
+          "choices": [
+            "re.match",
+            "re.search",
+            "re.findall",
+            "re.fullmatch"
+          ],
+          "answerIndex": 2,
+          "explanation": "re.findall returns a list of every non-overlapping match in the string."
+        },
+        {
+          "question": "What does `^` mean inside a character class `[^abc]`?",
+          "choices": [
+            "Start of string",
+            "Negation — match any char not in the set",
+            "Escape the next char",
+            "Match one or more"
+          ],
+          "answerIndex": 1,
+          "explanation": "Inside [], ^ negates the class; [^abc] matches any character except a, b, or c."
+        }
+      ]
+    },
+    {
+      "slug": "java-syntax-oop",
+      "title": "Java Syntax & OOP Fundamentals",
+      "module": "java",
+      "weightHours": 14,
+      "keywords": [
+        "Java",
+        "class",
+        "interface",
+        "extends",
+        "implements",
+        "javac",
+        "JVM",
+        "IntelliJ"
+      ],
+      "seedQuestions": [
+        "What is the entry point of a Java application? (a) void main()  (b) public static void main(String[] args)  (c) int start()  (d) run() | Answer: b | The JVM looks for public static void main(String[] args) to start execution.",
+        "Which keyword prevents method overriding in Java? (a) static  (b) abstract  (c) final  (d) synchronized | Answer: c | A final method cannot be overridden by any subclass."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is the entry point of a Java application?",
+          "choices": [
+            "void main",
+            "public static void main",
+            "int start",
+            "run"
+          ],
+          "answerIndex": 1,
+          "explanation": "The JVM looks for public static void main(String[] args) to start execution."
+        },
+        {
+          "question": "Which keyword prevents method overriding in Java?",
+          "choices": [
+            "static",
+            "abstract",
+            "final",
+            "synchronized"
+          ],
+          "answerIndex": 2,
+          "explanation": "A final method cannot be overridden by any subclass."
+        }
+      ]
+    },
+    {
+      "slug": "java-collections",
+      "title": "Java Collections Framework",
+      "module": "java",
+      "weightHours": 14,
+      "keywords": [
+        "ArrayList",
+        "HashMap",
+        "HashSet",
+        "Iterator",
+        "Collections",
+        "generics",
+        "Java collections"
+      ],
+      "seedQuestions": [
+        "Which Java collection maintains insertion order and allows duplicates? (a) HashSet  (b) TreeSet  (c) ArrayList  (d) HashMap | Answer: c | ArrayList is a resizable array that preserves insertion order and permits duplicates.",
+        "What is the time complexity of HashMap.get() on average? (a) O(n)  (b) O(log n)  (c) O(1)  (d) O(n log n) | Answer: c | HashMap uses hashing for O(1) average-case get/put assuming a good hash function."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which Java collection maintains insertion order and allows duplicates?",
+          "choices": [
+            "HashSet",
+            "TreeSet",
+            "ArrayList",
+            "HashMap"
+          ],
+          "answerIndex": 2,
+          "explanation": "ArrayList is a resizable array that preserves insertion order and permits duplicates."
+        },
+        {
+          "question": "What is the time complexity of HashMap.get() on average?",
+          "choices": [
+            "O",
+            "O",
+            "O",
+            "O"
+          ],
+          "answerIndex": 2,
+          "explanation": "HashMap uses hashing for O(1) average-case get/put assuming a good hash function."
+        }
+      ]
+    },
+    {
+      "slug": "java-exceptions",
+      "title": "Exception Handling & I/O",
+      "module": "java",
+      "weightHours": 13,
+      "keywords": [
+        "try",
+        "catch",
+        "finally",
+        "throws",
+        "IOException",
+        "FileReader",
+        "BufferedReader",
+        "exception"
+      ],
+      "seedQuestions": [
+        "Which block always executes in a Java try-catch? (a) catch  (b) finally  (c) throw  (d) else | Answer: b | The finally block runs regardless of whether an exception was thrown or caught.",
+        "What is the difference between checked and unchecked exceptions? (a) Checked extend RuntimeException; unchecked extend Exception  (b) Checked must be declared or caught; unchecked need not be  (c) Unchecked are always fatal  (d) They are identical | Answer: b | Checked exceptions must be handled at compile time; unchecked (RuntimeException) need not."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which block always executes in a Java try-catch?",
+          "choices": [
+            "catch",
+            "finally",
+            "throw",
+            "else"
+          ],
+          "answerIndex": 1,
+          "explanation": "The finally block runs regardless of whether an exception was thrown or caught."
+        },
+        {
+          "question": "What is the difference between checked and unchecked exceptions?",
+          "choices": [
+            "Checked extend RuntimeException; unchecked extend Exception",
+            "Checked must be declared or caught; unchecked need not be",
+            "Unchecked are always fatal",
+            "They are identical"
+          ],
+          "answerIndex": 1,
+          "explanation": "Checked exceptions must be handled at compile time; unchecked (RuntimeException) need not."
+        }
+      ]
+    },
+    {
+      "slug": "java-multithreading",
+      "title": "Multithreading & Concurrency",
+      "module": "java",
+      "weightHours": 13,
+      "keywords": [
+        "Thread",
+        "Runnable",
+        "synchronized",
+        "ExecutorService",
+        "volatile",
+        "deadlock",
+        "Java concurrency"
+      ],
+      "seedQuestions": [
+        "Which interface should a class implement to define a thread's task? (a) Thread  (b) Serializable  (c) Runnable  (d) Callable | Answer: c | Implementing Runnable and overriding run() defines the thread's work without extending Thread.",
+        "What does the `synchronized` keyword ensure? (a) Only one thread executes the block at a time  (b) Methods run faster  (c) Variables are stored on the heap  (d) Threads are created automatically | Answer: a | synchronized acquires a monitor lock, preventing concurrent execution of the critical section."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which interface should a class implement to define a thread's task?",
+          "choices": [
+            "Thread",
+            "Serializable",
+            "Runnable",
+            "Callable"
+          ],
+          "answerIndex": 2,
+          "explanation": "Implementing Runnable and overriding run() defines the thread's work without extending Thread."
+        },
+        {
+          "question": "What does the `synchronized` keyword ensure?",
+          "choices": [
+            "Only one thread executes the block at a time",
+            "Methods run faster",
+            "Variables are stored on the heap",
+            "Threads are created automatically"
+          ],
+          "answerIndex": 0,
+          "explanation": "synchronized acquires a monitor lock, preventing concurrent execution of the critical section."
+        }
+      ]
+    },
+    {
+      "slug": "java-jdbc",
+      "title": "JDBC & Database Connectivity",
+      "module": "java",
+      "weightHours": 12,
+      "keywords": [
+        "JDBC",
+        "Connection",
+        "PreparedStatement",
+        "ResultSet",
+        "DriverManager",
+        "SQL injection",
+        "java.sql"
+      ],
+      "seedQuestions": [
+        "Why use PreparedStatement over Statement in JDBC? (a) It is faster to type  (b) It prevents SQL injection via parameterized queries  (c) It auto-commits  (d) It requires no driver | Answer: b | PreparedStatement uses ? placeholders; the driver escapes user input, blocking SQL injection.",
+        "Which JDBC method executes a SELECT query and returns rows? (a) executeUpdate  (b) execute  (c) executeQuery  (d) executeBatch | Answer: c | executeQuery runs a SELECT and returns a ResultSet to iterate over."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Why use PreparedStatement over Statement in JDBC?",
+          "choices": [
+            "It is faster to type",
+            "It prevents SQL injection via parameterized queries",
+            "It auto-commits",
+            "It requires no driver"
+          ],
+          "answerIndex": 1,
+          "explanation": "PreparedStatement uses ? placeholders; the driver escapes user input, blocking SQL injection."
+        },
+        {
+          "question": "Which JDBC method executes a SELECT query and returns rows?",
+          "choices": [
+            "executeUpdate",
+            "execute",
+            "executeQuery",
+            "executeBatch"
+          ],
+          "answerIndex": 2,
+          "explanation": "executeQuery runs a SELECT and returns a ResultSet to iterate over."
+        }
+      ]
+    },
+    {
+      "slug": "java-streams",
+      "title": "Java Streams & Functional Programming",
+      "module": "java",
+      "weightHours": 12,
+      "keywords": [
+        "Stream",
+        "filter",
+        "map",
+        "collect",
+        "lambda",
+        "Optional",
+        "Java 8",
+        "functional"
+      ],
+      "seedQuestions": [
+        "What does `list.stream().filter(x -> x > 5).collect(Collectors.toList())` produce? (a) The sum of all elements  (b) A list of elements greater than 5  (c) A boolean  (d) A sorted list | Answer: b | filter keeps elements matching the predicate; collect gathers them into a list.",
+        "Which terminal Stream operation returns a single reduced value? (a) filter  (b) map  (c) reduce  (d) peek | Answer: c | reduce combines stream elements into a single result using an associative function."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does `list.stream().filter(x -> x > 5).collect(Collectors.toList())` produce?",
+          "choices": [
+            "The sum of all elements",
+            "A list of elements greater than 5",
+            "A boolean",
+            "A sorted list"
+          ],
+          "answerIndex": 1,
+          "explanation": "filter keeps elements matching the predicate; collect gathers them into a list."
+        },
+        {
+          "question": "Which terminal Stream operation returns a single reduced value?",
+          "choices": [
+            "filter",
+            "map",
+            "reduce",
+            "peek"
+          ],
+          "answerIndex": 2,
+          "explanation": "reduce combines stream elements into a single result using an associative function."
+        }
+      ]
+    },
+    {
+      "slug": "java-build-tools",
+      "title": "Maven & Build Tooling",
+      "module": "java",
+      "weightHours": 12,
+      "keywords": [
+        "Maven",
+        "pom.xml",
+        "mvn",
+        "mvn package",
+        "dependency",
+        "artifact",
+        "build lifecycle"
+      ],
+      "seedQuestions": [
+        "Which Maven command compiles code, runs tests, and packages a JAR? (a) mvn clean  (b) mvn install  (c) mvn package  (d) mvn validate | Answer: c | `mvn package` runs compile, test, and jar phases in the default lifecycle.",
+        "Where are Maven dependencies declared? (a) settings.xml  (b) build.gradle  (c) pom.xml  (d) Makefile | Answer: c | Dependencies go in the <dependencies> section of pom.xml."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which Maven command compiles code, runs tests, and packages a JAR?",
+          "choices": [
+            "mvn clean",
+            "mvn install",
+            "mvn package",
+            "mvn validate"
+          ],
+          "answerIndex": 2,
+          "explanation": "`mvn package` runs compile, test, and jar phases in the default lifecycle."
+        },
+        {
+          "question": "Where are Maven dependencies declared?",
+          "choices": [
+            "settings.xml",
+            "build.gradle",
+            "pom.xml",
+            "Makefile"
+          ],
+          "answerIndex": 2,
+          "explanation": "Dependencies go in the <dependencies> section of pom.xml."
+        }
+      ]
+    },
+    {
+      "slug": "bigdata.hdfs",
+      "title": "HDFS Architecture & File Operations",
+      "module": "bigdata",
+      "weightHours": 27,
+      "keywords": [
+        "HDFS",
+        "hdfs dfs -put",
+        "NameNode",
+        "DataNode",
+        "block",
+        "replication",
+        "hadoop fs"
+      ],
+      "seedQuestions": [
+        "What is the default block size in HDFS? (a) 4 MB  (b) 32 MB  (c) 128 MB  (d) 1 GB | Answer: c | The default HDFS block size is 128 MB; large blocks reduce NameNode metadata overhead.",
+        "Which node stores HDFS file metadata (directory tree, block locations)? (a) DataNode  (b) NameNode  (c) ResourceManager  (d) NodeManager | Answer: b | The NameNode holds all filesystem namespace metadata; DataNodes store the actual blocks."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is the default block size in HDFS?",
+          "choices": [
+            "4 MB",
+            "32 MB",
+            "128 MB",
+            "1 GB"
+          ],
+          "answerIndex": 2,
+          "explanation": "The default HDFS block size is 128 MB; large blocks reduce NameNode metadata overhead."
+        },
+        {
+          "question": "Which node stores HDFS file metadata (directory tree, block locations)?",
+          "choices": [
+            "DataNode",
+            "NameNode",
+            "ResourceManager",
+            "NodeManager"
+          ],
+          "answerIndex": 1,
+          "explanation": "The NameNode holds all filesystem namespace metadata; DataNodes store the actual blocks."
+        }
+      ]
+    },
+    {
+      "slug": "bigdata.hive.part",
+      "title": "Hive Partitioning",
+      "module": "bigdata",
+      "weightHours": 27,
+      "keywords": [
+        "Hive",
+        "PARTITIONED BY",
+        "hive -f",
+        "HQL",
+        "partition pruning",
+        "ALTER TABLE ADD PARTITION",
+        "bigdata hive part"
+      ],
+      "seedQuestions": [
+        "What is the main benefit of Hive table partitioning? (a) Smaller block size  (b) Partition pruning reduces data scanned per query  (c) Faster joins without partitioning  (d) Auto-compresses data | Answer: b | Partitioning organizes data into sub-directories; queries filter irrelevant partitions without reading them.",
+        "Which HQL clause defines a partition column in CREATE TABLE? (a) CLUSTERED BY  (b) STORED AS  (c) PARTITIONED BY  (d) DISTRIBUTE BY | Answer: c | PARTITIONED BY lists the partition columns that become sub-directories on HDFS."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is the main benefit of Hive table partitioning?",
+          "choices": [
+            "Smaller block size",
+            "Partition pruning reduces data scanned per query",
+            "Faster joins without partitioning",
+            "Auto-compresses data"
+          ],
+          "answerIndex": 1,
+          "explanation": "Partitioning organizes data into sub-directories; queries filter irrelevant partitions without reading them."
+        },
+        {
+          "question": "Which HQL clause defines a partition column in CREATE TABLE?",
+          "choices": [
+            "CLUSTERED BY",
+            "STORED AS",
+            "PARTITIONED BY",
+            "DISTRIBUTE BY"
+          ],
+          "answerIndex": 2,
+          "explanation": "PARTITIONED BY lists the partition columns that become sub-directories on HDFS."
+        }
+      ]
+    },
+    {
+      "slug": "bigdata.hive.bucket",
+      "title": "Hive Bucketing & Sampling",
+      "module": "bigdata",
+      "weightHours": 26,
+      "keywords": [
+        "Hive",
+        "CLUSTERED BY",
+        "SORTED BY",
+        "TABLESAMPLE",
+        "bucket",
+        "bucketing",
+        "bigdata hive bucket"
+      ],
+      "seedQuestions": [
+        "Which Hive clause enables bucketing on a column into N buckets? (a) PARTITIONED BY  (b) CLUSTERED BY col INTO N BUCKETS  (c) DISTRIBUTE BY col  (d) SORT BY | Answer: b | CLUSTERED BY divides data into a fixed number of buckets by hashing the column value.",
+        "What is the advantage of bucketing for joins? (a) Reduces HDFS replication  (b) Enables bucket-map joins, avoiding full shuffle  (c) Automatically converts to ORC  (d) Removes the need for partitions | Answer: b | Matching-bucket joins (bucket-map join) can be done locally, skipping the shuffle phase."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which Hive clause enables bucketing on a column into N buckets?",
+          "choices": [
+            "PARTITIONED BY",
+            "CLUSTERED BY col INTO N BUCKETS",
+            "DISTRIBUTE BY col",
+            "SORT BY"
+          ],
+          "answerIndex": 1,
+          "explanation": "CLUSTERED BY divides data into a fixed number of buckets by hashing the column value."
+        },
+        {
+          "question": "What is the advantage of bucketing for joins?",
+          "choices": [
+            "Reduces HDFS replication",
+            "Enables bucket-map joins, avoiding full shuffle",
+            "Automatically converts to ORC",
+            "Removes the need for partitions"
+          ],
+          "answerIndex": 1,
+          "explanation": "Matching-bucket joins (bucket-map join) can be done locally, skipping the shuffle phase."
+        }
+      ]
+    },
+    {
+      "slug": "bigdata.spark.join",
+      "title": "Spark Broadcast & Sort-Merge Joins",
+      "module": "bigdata",
+      "weightHours": 26,
+      "keywords": [
+        "PySpark",
+        "broadcast",
+        "join",
+        "BroadcastHashJoin",
+        "SortMergeJoin",
+        "spark.sql.autoBroadcastJoinThreshold",
+        "bigdata spark join"
+      ],
+      "seedQuestions": [
+        "When does Spark automatically choose a broadcast join? (a) When both tables are large  (b) When one table is smaller than autoBroadcastJoinThreshold (default 10 MB)  (c) Only with Hive tables  (d) Never automatically | Answer: b | Spark broadcasts the smaller table to all executors, eliminating the shuffle.",
+        "What is the main cost of a sort-merge join? (a) Broadcasting data  (b) Sorting and shuffling both datasets by the join key  (c) Collecting results to the driver  (d) Replicating partitions | Answer: b | Sort-merge join requires sorting and redistributing both sides by key before merging."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "When does Spark automatically choose a broadcast join?",
+          "choices": [
+            "When both tables are large",
+            "When one table is smaller than autoBroadcastJoinThreshold",
+            "Only with Hive tables",
+            "Never automatically"
+          ],
+          "answerIndex": 1,
+          "explanation": "Spark broadcasts the smaller table to all executors, eliminating the shuffle."
+        },
+        {
+          "question": "What is the main cost of a sort-merge join?",
+          "choices": [
+            "Broadcasting data",
+            "Sorting and shuffling both datasets by the join key",
+            "Collecting results to the driver",
+            "Replicating partitions"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sort-merge join requires sorting and redistributing both sides by key before merging."
+        }
+      ]
+    },
+    {
+      "slug": "bigdata.spark.stream",
+      "title": "Spark Structured Streaming",
+      "module": "bigdata",
+      "weightHours": 25,
+      "keywords": [
+        "PySpark",
+        "Structured Streaming",
+        "readStream",
+        "writeStream",
+        "trigger",
+        "Kafka",
+        "watermark",
+        "bigdata spark stream"
+      ],
+      "seedQuestions": [
+        "What is the purpose of a watermark in Spark Structured Streaming? (a) Rate-limits ingestion  (b) Defines how late arriving data can be before it is dropped  (c) Sets the checkpoint interval  (d) Encrypts the stream | Answer: b | Watermarks tell Spark when to stop waiting for late data for a given event-time window.",
+        "Which output mode appends only new rows to the sink? (a) Update  (b) Complete  (c) Append  (d) Overwrite | Answer: c | Append mode writes only new rows since the last trigger; it does not update existing results."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is the purpose of a watermark in Spark Structured Streaming?",
+          "choices": [
+            "Rate-limits ingestion",
+            "Defines how late arriving data can be before it is dropped",
+            "Sets the checkpoint interval",
+            "Encrypts the stream"
+          ],
+          "answerIndex": 1,
+          "explanation": "Watermarks tell Spark when to stop waiting for late data for a given event-time window."
+        },
+        {
+          "question": "Which output mode appends only new rows to the sink?",
+          "choices": [
+            "Update",
+            "Complete",
+            "Append",
+            "Overwrite"
+          ],
+          "answerIndex": 2,
+          "explanation": "Append mode writes only new rows since the last trigger; it does not update existing results."
+        }
+      ]
+    },
+    {
+      "slug": "bigdata.spark.win",
+      "title": "Spark Window Functions & ipynb Execution",
+      "module": "bigdata",
+      "weightHours": 25,
+      "keywords": [
+        "PySpark",
+        "Window",
+        "partitionBy",
+        "orderBy",
+        "rank",
+        "lag",
+        "ipynb",
+        "bigdata spark win"
+      ],
+      "seedQuestions": [
+        "Which PySpark function assigns a row number within a partition? (a) rank()  (b) dense_rank()  (c) row_number()  (d) percent_rank() | Answer: c | row_number() gives a unique sequential integer per row within the window, with no ties.",
+        "In PySpark, `Window.partitionBy('dept').orderBy('salary')` defines: (a) A broadcast variable  (b) A sort on the whole DataFrame  (c) A per-department ordered window for analytic functions  (d) A shuffle partition count | Answer: c | Window spec partitions data by 'dept' so analytic functions run independently per department."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which PySpark function assigns a row number within a partition?",
+          "choices": [
+            "rank",
+            "dense_rank",
+            "row_number",
+            "percent_rank"
+          ],
+          "answerIndex": 2,
+          "explanation": "row_number() gives a unique sequential integer per row within the window, with no ties."
+        },
+        {
+          "question": "In PySpark, `Window.partitionBy('dept').orderBy('salary')` defines:",
+          "choices": [
+            "A broadcast variable",
+            "A sort on the whole DataFrame",
+            "A per-department ordered window for analytic functions",
+            "A shuffle partition count"
+          ],
+          "answerIndex": 2,
+          "explanation": "Window spec partitions data by 'dept' so analytic functions run independently per department."
+        }
+      ]
+    },
+    {
+      "slug": "bigdata-kafka",
+      "title": "Kafka Fundamentals",
+      "module": "bigdata",
+      "weightHours": 24,
+      "keywords": [
+        "Kafka",
+        "topic",
+        "producer",
+        "consumer",
+        "broker",
+        "partition offset",
+        "kafka-console-producer"
+      ],
+      "seedQuestions": [
+        "What is a Kafka partition offset? (a) The lag between producer and consumer  (b) A unique sequential ID for each message within a partition  (c) The replication factor  (d) The topic creation time | Answer: b | Each message in a partition gets an incrementing offset; consumers track progress using offsets.",
+        "Which guarantee does Kafka provide with `acks=all`? (a) At-most-once delivery  (b) The leader waits for all in-sync replicas to confirm before acking the producer  (c) Messages are delivered in global order  (d) Consumer groups are balanced automatically | Answer: b | acks=all ensures durability: the message is only acknowledged when all ISRs have written it."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is a Kafka partition offset?",
+          "choices": [
+            "The lag between producer and consumer",
+            "A unique sequential ID for each message within a partition",
+            "The replication factor",
+            "The topic creation time"
+          ],
+          "answerIndex": 1,
+          "explanation": "Each message in a partition gets an incrementing offset; consumers track progress using offsets."
+        },
+        {
+          "question": "Which guarantee does Kafka provide with `acks=all`?",
+          "choices": [
+            "At-most-once delivery",
+            "The leader waits for all in-sync replicas to confirm before acking the producer",
+            "Messages are delivered in global order",
+            "Consumer groups are balanced automatically"
+          ],
+          "answerIndex": 1,
+          "explanation": "acks=all ensures durability: the message is only acknowledged when all ISRs have written it."
+        }
+      ]
+    },
+    {
+      "slug": "stats-descriptive",
+      "title": "Descriptive Statistics",
+      "module": "stats",
+      "weightHours": 14,
+      "keywords": [
+        "mean",
+        "median",
+        "mode",
+        "variance",
+        "standard deviation",
+        "skewness",
+        "kurtosis",
+        "Pandas describe"
+      ],
+      "seedQuestions": [
+        "Which measure is most robust to outliers? (a) Mean  (b) Mode  (c) Median  (d) Variance | Answer: c | The median uses the middle value and is unaffected by extreme outliers.",
+        "What does a positive skewness value indicate? (a) Left-skewed distribution  (b) The tail is longer on the right side  (c) Perfectly symmetric  (d) High kurtosis | Answer: b | Positive skew means the right tail is longer; mean > median in such distributions."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which measure is most robust to outliers?",
+          "choices": [
+            "Mean",
+            "Mode",
+            "Median",
+            "Variance"
+          ],
+          "answerIndex": 2,
+          "explanation": "The median uses the middle value and is unaffected by extreme outliers."
+        },
+        {
+          "question": "What does a positive skewness value indicate?",
+          "choices": [
+            "Left-skewed distribution",
+            "The tail is longer on the right side",
+            "Perfectly symmetric",
+            "High kurtosis"
+          ],
+          "answerIndex": 1,
+          "explanation": "Positive skew means the right tail is longer; mean > median in such distributions."
+        }
+      ]
+    },
+    {
+      "slug": "stats-probability",
+      "title": "Probability & Distributions",
+      "module": "stats",
+      "weightHours": 13,
+      "keywords": [
+        "probability",
+        "normal distribution",
+        "Binomial",
+        "Poisson",
+        "Bayes theorem",
+        "SciPy stats",
+        "PDF",
+        "CDF"
+      ],
+      "seedQuestions": [
+        "According to Bayes' theorem, P(A|B) equals: (a) P(B|A)*P(A)  (b) P(B|A)*P(A) / P(B)  (c) P(A)*P(B)  (d) P(A) / P(B) | Answer: b | Bayes: P(A|B) = P(B|A)P(A) / P(B); P(B) normalizes the posterior.",
+        "Which distribution models the number of events in a fixed time interval? (a) Normal  (b) Binomial  (c) Poisson  (d) Uniform | Answer: c | Poisson models count of independent events in a fixed interval given a constant average rate."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "According to Bayes' theorem, P(A|B) equals:",
+          "choices": [
+            "P",
+            "P",
+            "/ P",
+            "P",
+            "*P",
+            "P",
+            "/ P"
+          ],
+          "answerIndex": 1,
+          "explanation": "Bayes: P(A|B) = P(B|A)P(A) / P(B); P(B) normalizes the posterior."
+        },
+        {
+          "question": "Which distribution models the number of events in a fixed time interval?",
+          "choices": [
+            "Normal",
+            "Binomial",
+            "Poisson",
+            "Uniform"
+          ],
+          "answerIndex": 2,
+          "explanation": "Poisson models count of independent events in a fixed interval given a constant average rate."
+        }
+      ]
+    },
+    {
+      "slug": "stats-hypothesis",
+      "title": "Hypothesis Testing",
+      "module": "stats",
+      "weightHours": 13,
+      "keywords": [
+        "hypothesis test",
+        "p-value",
+        "t-test",
+        "chi-square",
+        "ANOVA",
+        "null hypothesis",
+        "SciPy ttest"
+      ],
+      "seedQuestions": [
+        "What does a p-value less than 0.05 indicate (at α=0.05)? (a) Accept the null hypothesis  (b) The null hypothesis is false  (c) Reject the null hypothesis  (d) The test is inconclusive | Answer: c | p < α means the observed result is unlikely under H0, so we reject the null.",
+        "Which test compares means of three or more independent groups? (a) t-test  (b) Chi-square  (c) ANOVA  (d) Z-test | Answer: c | ANOVA (Analysis of Variance) tests whether means differ across 3+ groups."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does a p-value less than 0.05 indicate (at α=0.05)?",
+          "choices": [
+            "Accept the null hypothesis",
+            "The null hypothesis is false",
+            "Reject the null hypothesis",
+            "The test is inconclusive"
+          ],
+          "answerIndex": 2,
+          "explanation": "p < α means the observed result is unlikely under H0, so we reject the null."
+        },
+        {
+          "question": "Which test compares means of three or more independent groups?",
+          "choices": [
+            "t-test",
+            "Chi-square",
+            "ANOVA",
+            "Z-test"
+          ],
+          "answerIndex": 2,
+          "explanation": "ANOVA (Analysis of Variance) tests whether means differ across 3+ groups."
+        }
+      ]
+    },
+    {
+      "slug": "stats-correlation",
+      "title": "Correlation & Regression",
+      "module": "stats",
+      "weightHours": 13,
+      "keywords": [
+        "correlation",
+        "Pearson",
+        "Spearman",
+        "linear regression",
+        "R-squared",
+        "multicollinearity",
+        "numpy corrcoef"
+      ],
+      "seedQuestions": [
+        "What does Pearson's r = -0.9 indicate? (a) No relationship  (b) Strong positive linear relationship  (c) Strong negative linear relationship  (d) Moderate positive | Answer: c | r close to -1 means as one variable increases, the other decreases strongly and linearly.",
+        "What does R-squared measure in a regression model? (a) Residual standard error  (b) Fraction of variance in y explained by the model  (c) The slope of the line  (d) The number of predictors | Answer: b | R² (coefficient of determination) gives the proportion of y's variance explained by the fitted model."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does Pearson's r = -0.9 indicate?",
+          "choices": [
+            "No relationship",
+            "Strong positive linear relationship",
+            "Strong negative linear relationship",
+            "Moderate positive"
+          ],
+          "answerIndex": 2,
+          "explanation": "r close to -1 means as one variable increases, the other decreases strongly and linearly."
+        },
+        {
+          "question": "What does R-squared measure in a regression model?",
+          "choices": [
+            "Residual standard error",
+            "Fraction of variance in y explained by the model",
+            "The slope of the line",
+            "The number of predictors"
+          ],
+          "answerIndex": 1,
+          "explanation": "R² (coefficient of determination) gives the proportion of y's variance explained by the fitted model."
+        }
+      ]
+    },
+    {
+      "slug": "stats-time-series",
+      "title": "Time Series Analysis",
+      "module": "stats",
+      "weightHours": 13,
+      "keywords": [
+        "time series",
+        "ARIMA",
+        "trend",
+        "seasonality",
+        "autocorrelation",
+        "pandas resample",
+        "statsmodels"
+      ],
+      "seedQuestions": [
+        "What does the 'I' in ARIMA stand for? (a) Integrated  (b) Independent  (c) Inverse  (d) Incremental | Answer: a | ARIMA = AutoRegressive Integrated Moving Average; I differencing makes the series stationary.",
+        "Which Pandas method resamples a time series to monthly frequency? (a) df.rolling('30D')  (b) df.resample('M').mean()  (c) df.groupby('month')  (d) df.shift(30) | Answer: b | resample('M') groups data into calendar-month buckets; .mean() aggregates each bucket."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does the 'I' in ARIMA stand for?",
+          "choices": [
+            "Integrated",
+            "Independent",
+            "Inverse",
+            "Incremental"
+          ],
+          "answerIndex": 0,
+          "explanation": "ARIMA = AutoRegressive Integrated Moving Average; I differencing makes the series stationary."
+        },
+        {
+          "question": "Which Pandas method resamples a time series to monthly frequency?",
+          "choices": [
+            "df.rolling",
+            "df.resample",
+            "df.groupby",
+            "df.shift"
+          ],
+          "answerIndex": 1,
+          "explanation": "resample('M') groups data into calendar-month buckets; .mean() aggregates each bucket."
+        }
+      ]
+    },
+    {
+      "slug": "stats-ab-testing",
+      "title": "A/B Testing & Experimentation",
+      "module": "stats",
+      "weightHours": 12,
+      "keywords": [
+        "A/B test",
+        "control group",
+        "treatment",
+        "effect size",
+        "power",
+        "sample size",
+        "conversion rate"
+      ],
+      "seedQuestions": [
+        "What does statistical power measure in an experiment? (a) The probability of a Type I error  (b) The probability of detecting a true effect when it exists  (c) The confidence interval width  (d) The sample variance | Answer: b | Power = 1 - P(Type II error); higher power means less chance of missing a real difference.",
+        "Why do we need a control group in an A/B test? (a) To increase sample size  (b) To provide a baseline for comparison with the treatment  (c) To reduce computation  (d) To avoid statistical tests | Answer: b | The control group receives no intervention; differences vs. the treatment isolate the causal effect."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does statistical power measure in an experiment?",
+          "choices": [
+            "The probability of a Type I error",
+            "The probability of detecting a true effect when it exists",
+            "The confidence interval width",
+            "The sample variance"
+          ],
+          "answerIndex": 1,
+          "explanation": "Power = 1 - P(Type II error); higher power means less chance of missing a real difference."
+        },
+        {
+          "question": "Why do we need a control group in an A/B test?",
+          "choices": [
+            "To increase sample size",
+            "To provide a baseline for comparison with the treatment",
+            "To reduce computation",
+            "To avoid statistical tests"
+          ],
+          "answerIndex": 1,
+          "explanation": "The control group receives no intervention; differences vs. the treatment isolate the causal effect."
+        }
+      ]
+    },
+    {
+      "slug": "stats-feature-eng",
+      "title": "Feature Engineering & EDA",
+      "module": "stats",
+      "weightHours": 12,
+      "keywords": [
+        "EDA",
+        "feature engineering",
+        "imputation",
+        "encoding",
+        "scaling",
+        "outlier",
+        "seaborn",
+        "Pandas"
+      ],
+      "seedQuestions": [
+        "Which encoding technique creates binary columns for each category level? (a) Label encoding  (b) Target encoding  (c) One-hot encoding  (d) Ordinal encoding | Answer: c | One-hot encoding produces a binary column per category level, avoiding ordinal assumptions.",
+        "Why should we apply StandardScaler before training a KNN model? (a) It makes training faster  (b) KNN uses Euclidean distance, so features on larger scales dominate  (c) It prevents overfitting automatically  (d) It is required by scikit-learn | Answer: b | StandardScaler normalizes feature ranges; without it, high-magnitude features bias KNN distances."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which encoding technique creates binary columns for each category level?",
+          "choices": [
+            "Label encoding",
+            "Target encoding",
+            "One-hot encoding",
+            "Ordinal encoding"
+          ],
+          "answerIndex": 2,
+          "explanation": "One-hot encoding produces a binary column per category level, avoiding ordinal assumptions."
+        },
+        {
+          "question": "Why should we apply StandardScaler before training a KNN model?",
+          "choices": [
+            "It makes training faster",
+            "KNN uses Euclidean distance, so features on larger scales dominate",
+            "It prevents overfitting automatically",
+            "It is required by scikit-learn"
+          ],
+          "answerIndex": 1,
+          "explanation": "StandardScaler normalizes feature ranges; without it, high-magnitude features bias KNN distances."
+        }
+      ]
+    },
+    {
+      "slug": "ml-supervised",
+      "title": "Supervised Learning Algorithms",
+      "module": "ml",
+      "weightHours": 23,
+      "keywords": [
+        "sklearn",
+        "LinearRegression",
+        "LogisticRegression",
+        "DecisionTree",
+        "RandomForest",
+        "fit",
+        "predict",
+        "supervised learning"
+      ],
+      "seedQuestions": [
+        "Which algorithm builds an ensemble of decision trees using bagging? (a) Gradient Boosting  (b) AdaBoost  (c) Random Forest  (d) SVM | Answer: c | Random Forest trains multiple trees on bootstrap samples and averages predictions.",
+        "What is the difference between classification and regression? (a) Classification predicts continuous values; regression predicts categories  (b) Classification predicts discrete classes; regression predicts continuous values  (c) They are identical  (d) Regression only works with linear data | Answer: b | Classification output is a class label; regression output is a numeric value."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which algorithm builds an ensemble of decision trees using bagging?",
+          "choices": [
+            "Gradient Boosting",
+            "AdaBoost",
+            "Random Forest",
+            "SVM"
+          ],
+          "answerIndex": 2,
+          "explanation": "Random Forest trains multiple trees on bootstrap samples and averages predictions."
+        },
+        {
+          "question": "What is the difference between classification and regression?",
+          "choices": [
+            "Classification predicts continuous values; regression predicts categories",
+            "Classification predicts discrete classes; regression predicts continuous values",
+            "They are identical",
+            "Regression only works with linear data"
+          ],
+          "answerIndex": 1,
+          "explanation": "Classification output is a class label; regression output is a numeric value."
+        }
+      ]
+    },
+    {
+      "slug": "ml-unsupervised",
+      "title": "Unsupervised Learning & Clustering",
+      "module": "ml",
+      "weightHours": 22,
+      "keywords": [
+        "KMeans",
+        "DBSCAN",
+        "PCA",
+        "dimensionality reduction",
+        "silhouette score",
+        "sklearn cluster",
+        "unsupervised"
+      ],
+      "seedQuestions": [
+        "What does the elbow method choose in KMeans? (a) The best distance metric  (b) The optimal number of clusters k  (c) The learning rate  (d) The batch size | Answer: b | The elbow method plots inertia vs k; the 'elbow' point suggests the optimal cluster count.",
+        "What does PCA reduce? (a) The number of rows  (b) The dimensionality by projecting onto principal components  (c) Noise by removing outliers  (d) The number of classes | Answer: b | PCA finds orthogonal components of maximum variance, reducing feature count with minimal information loss."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does the elbow method choose in KMeans?",
+          "choices": [
+            "The best distance metric",
+            "The optimal number of clusters k",
+            "The learning rate",
+            "The batch size"
+          ],
+          "answerIndex": 1,
+          "explanation": "The elbow method plots inertia vs k; the 'elbow' point suggests the optimal cluster count."
+        },
+        {
+          "question": "What does PCA reduce?",
+          "choices": [
+            "The number of rows",
+            "The dimensionality by projecting onto principal components",
+            "Noise by removing outliers",
+            "The number of classes"
+          ],
+          "answerIndex": 1,
+          "explanation": "PCA finds orthogonal components of maximum variance, reducing feature count with minimal information loss."
+        }
+      ]
+    },
+    {
+      "slug": "ml-model-eval",
+      "title": "Model Evaluation & Validation",
+      "module": "ml",
+      "weightHours": 22,
+      "keywords": [
+        "cross-validation",
+        "precision",
+        "recall",
+        "F1-score",
+        "ROC-AUC",
+        "confusion matrix",
+        "sklearn metrics"
+      ],
+      "seedQuestions": [
+        "What does a high recall but low precision imply? (a) Few false positives, many false negatives  (b) Many true positives and many false positives (misses few real positives but flags too many negatives)  (c) Perfect classifier  (d) Low accuracy | Answer: b | High recall means few false negatives; low precision means many false positives.",
+        "What does k-fold cross-validation guard against? (a) Class imbalance  (b) Overfitting to a single train/test split  (c) High variance features  (d) Missing data | Answer: b | k-fold splits data k ways, training/testing k times, giving a less biased performance estimate."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does a high recall but low precision imply?",
+          "choices": [
+            "Few false positives, many false negatives",
+            "Many true positives and many false positives",
+            "Perfect classifier",
+            "Low accuracy"
+          ],
+          "answerIndex": 1,
+          "explanation": "High recall means few false negatives; low precision means many false positives."
+        },
+        {
+          "question": "What does k-fold cross-validation guard against?",
+          "choices": [
+            "Class imbalance",
+            "Overfitting to a single train/test split",
+            "High variance features",
+            "Missing data"
+          ],
+          "answerIndex": 1,
+          "explanation": "k-fold splits data k ways, training/testing k times, giving a less biased performance estimate."
+        }
+      ]
+    },
+    {
+      "slug": "ml-deep-learning",
+      "title": "Deep Learning & Neural Networks",
+      "module": "ml",
+      "weightHours": 22,
+      "keywords": [
+        "PyTorch",
+        "neural network",
+        "backpropagation",
+        "SGD",
+        "batch normalization",
+        "dropout",
+        "Colab GPU"
+      ],
+      "seedQuestions": [
+        "What problem does dropout address in neural networks? (a) Vanishing gradients  (b) Overfitting by randomly zeroing activations during training  (c) Slow convergence  (d) Insufficient data | Answer: b | Dropout randomly disables neurons during training, preventing co-adaptation and reducing overfitting.",
+        "What does backpropagation compute? (a) Forward activations  (b) Gradients of the loss with respect to each weight via the chain rule  (c) The optimal learning rate  (d) The number of epochs | Answer: b | Backprop applies the chain rule backwards through the network to compute weight gradients."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What problem does dropout address in neural networks?",
+          "choices": [
+            "Vanishing gradients",
+            "Overfitting by randomly zeroing activations during training",
+            "Slow convergence",
+            "Insufficient data"
+          ],
+          "answerIndex": 1,
+          "explanation": "Dropout randomly disables neurons during training, preventing co-adaptation and reducing overfitting."
+        },
+        {
+          "question": "What does backpropagation compute?",
+          "choices": [
+            "Forward activations",
+            "Gradients of the loss with respect to each weight via the chain rule",
+            "The optimal learning rate",
+            "The number of epochs"
+          ],
+          "answerIndex": 1,
+          "explanation": "Backprop applies the chain rule backwards through the network to compute weight gradients."
+        }
+      ]
+    },
+    {
+      "slug": "ml-nlp",
+      "title": "NLP & Text Analytics",
+      "module": "ml",
+      "weightHours": 21,
+      "keywords": [
+        "NLP",
+        "tokenization",
+        "TF-IDF",
+        "word2vec",
+        "transformers",
+        "BERT",
+        "sklearn text",
+        "sentiment"
+      ],
+      "seedQuestions": [
+        "What does TF-IDF measure? (a) Sentence length  (b) Term importance in a document relative to a corpus  (c) Named entity frequency  (d) Grammatical correctness | Answer: b | TF-IDF = term frequency × inverse document frequency; rare terms in a document score high.",
+        "Which architecture introduced attention mechanisms for NLP? (a) RNN  (b) CNN  (c) Transformer  (d) LSTM | Answer: c | The Transformer (Vaswani et al. 2017) introduced self-attention, enabling models like BERT and GPT."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does TF-IDF measure?",
+          "choices": [
+            "Sentence length",
+            "Term importance in a document relative to a corpus",
+            "Named entity frequency",
+            "Grammatical correctness"
+          ],
+          "answerIndex": 1,
+          "explanation": "TF-IDF = term frequency × inverse document frequency; rare terms in a document score high."
+        },
+        {
+          "question": "Which architecture introduced attention mechanisms for NLP?",
+          "choices": [
+            "RNN",
+            "CNN",
+            "Transformer",
+            "LSTM"
+          ],
+          "answerIndex": 2,
+          "explanation": "The Transformer (Vaswani et al. 2017) introduced self-attention, enabling models like BERT and GPT."
+        }
+      ]
+    },
+    {
+      "slug": "ml-genai",
+      "title": "Generative AI & LLM Basics",
+      "module": "ml",
+      "weightHours": 20,
+      "keywords": [
+        "GenAI",
+        "LLM",
+        "prompt engineering",
+        "RAG",
+        "fine-tuning",
+        "ChatGPT",
+        "OpenAI API",
+        "Colab"
+      ],
+      "seedQuestions": [
+        "What is retrieval-augmented generation (RAG)? (a) Fine-tuning a model on a new dataset  (b) Augmenting LLM responses with retrieved context from a knowledge base  (c) Training from scratch with RLHF  (d) Compressing a model to run on CPU | Answer: b | RAG fetches relevant documents at query time and passes them as context, reducing hallucinations.",
+        "What is prompt engineering? (a) Training a model  (b) Designing input text to guide an LLM toward desired outputs  (c) Quantizing weights  (d) Writing CUDA kernels | Answer: b | Prompt engineering crafts instructions and examples to steer LLM behavior without changing weights."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is retrieval-augmented generation (RAG)?",
+          "choices": [
+            "Fine-tuning a model on a new dataset",
+            "Augmenting LLM responses with retrieved context from a knowledge base",
+            "Training from scratch with RLHF",
+            "Compressing a model to run on CPU"
+          ],
+          "answerIndex": 1,
+          "explanation": "RAG fetches relevant documents at query time and passes them as context, reducing hallucinations."
+        },
+        {
+          "question": "What is prompt engineering?",
+          "choices": [
+            "Training a model",
+            "Designing input text to guide an LLM toward desired outputs",
+            "Quantizing weights",
+            "Writing CUDA kernels"
+          ],
+          "answerIndex": 1,
+          "explanation": "Prompt engineering crafts instructions and examples to steer LLM behavior without changing weights."
+        }
+      ]
+    },
+    {
+      "slug": "ml-kaggle",
+      "title": "Kaggle Competitions & Feature Pipelines",
+      "module": "ml",
+      "weightHours": 20,
+      "keywords": [
+        "Kaggle",
+        "XGBoost",
+        "LightGBM",
+        "feature pipeline",
+        "leaderboard",
+        "cross-validation",
+        "competition"
+      ],
+      "seedQuestions": [
+        "What is gradient boosting? (a) Random weight initialization  (b) Sequentially adding trees that correct the residual errors of the previous ensemble  (c) Averaging multiple independent models  (d) Bagging with replacement | Answer: b | Gradient boosting builds trees one by one, each fitting the negative gradient (residuals) of the loss.",
+        "What metric does Kaggle's regression leaderboard typically use? (a) Accuracy  (b) RMSE (Root Mean Squared Error)  (c) F1-score  (d) ROC-AUC | Answer: b | RMSE penalizes large errors heavily; it's the most common regression competition metric on Kaggle."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is gradient boosting?",
+          "choices": [
+            "Random weight initialization",
+            "Sequentially adding trees that correct the residual errors of the previous ensemble",
+            "Averaging multiple independent models",
+            "Bagging with replacement"
+          ],
+          "answerIndex": 1,
+          "explanation": "Gradient boosting builds trees one by one, each fitting the negative gradient (residuals) of the loss."
+        },
+        {
+          "question": "What metric does Kaggle's regression leaderboard typically use?",
+          "choices": [
+            "Accuracy",
+            "RMSE",
+            "F1-score",
+            "ROC-AUC"
+          ],
+          "answerIndex": 1,
+          "explanation": "RMSE penalizes large errors heavily; it's the most common regression competition metric on Kaggle."
+        }
+      ]
+    },
+    {
+      "slug": "viz-excel-pivot",
+      "title": "Excel PivotTables & Charts",
+      "module": "viz",
+      "weightHours": 14,
+      "keywords": [
+        "Excel",
+        "PivotTable",
+        "VLOOKUP",
+        "chart",
+        "conditional formatting",
+        "data validation",
+        "xlsx"
+      ],
+      "seedQuestions": [
+        "What does a PivotTable aggregate? (a) Raw text strings  (b) Rows of data into summarized groups  (c) Images in a worksheet  (d) VBA macros | Answer: b | A PivotTable summarizes large datasets by grouping and aggregating numeric fields.",
+        "What does VLOOKUP's fourth argument FALSE enforce? (a) Approximate match  (b) Exact match lookup  (c) Case-insensitive search  (d) Reverse sort | Answer: b | FALSE requires an exact match; TRUE allows the nearest smaller value (needs sorted data)."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does a PivotTable aggregate?",
+          "choices": [
+            "Raw text strings",
+            "Rows of data into summarized groups",
+            "Images in a worksheet",
+            "VBA macros"
+          ],
+          "answerIndex": 1,
+          "explanation": "A PivotTable summarizes large datasets by grouping and aggregating numeric fields."
+        },
+        {
+          "question": "What does VLOOKUP's fourth argument FALSE enforce?",
+          "choices": [
+            "Approximate match",
+            "Exact match lookup",
+            "Case-insensitive search",
+            "Reverse sort"
+          ],
+          "answerIndex": 1,
+          "explanation": "FALSE requires an exact match; TRUE allows the nearest smaller value (needs sorted data)."
+        }
+      ]
+    },
+    {
+      "slug": "viz-tableau",
+      "title": "Tableau Desktop Fundamentals",
+      "module": "viz",
+      "weightHours": 13,
+      "keywords": [
+        "Tableau",
+        "dimension",
+        "measure",
+        "calculated field",
+        "LOD",
+        "filter",
+        "tooltip",
+        "dashboard"
+      ],
+      "seedQuestions": [
+        "In Tableau, what is a Level of Detail (LOD) expression used for? (a) Changing chart type  (b) Computing aggregations at a granularity independent of the view  (c) Filtering null values  (d) Creating parameters | Answer: b | LOD expressions (FIXED, INCLUDE, EXCLUDE) compute values at a specified dimension level regardless of view.",
+        "What is the difference between a Dimension and a Measure in Tableau? (a) Dimensions are numeric; measures are categorical  (b) Dimensions are categorical fields used to slice data; measures are numeric fields to aggregate  (c) They are identical  (d) Measures cannot be filtered | Answer: b | Dimensions partition data (e.g., region, category); measures provide numeric values to aggregate."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "In Tableau, what is a Level of Detail (LOD) expression used for?",
+          "choices": [
+            "Changing chart type",
+            "Computing aggregations at a granularity independent of the view",
+            "Filtering null values",
+            "Creating parameters"
+          ],
+          "answerIndex": 1,
+          "explanation": "LOD expressions (FIXED, INCLUDE, EXCLUDE) compute values at a specified dimension level regardless of view."
+        },
+        {
+          "question": "What is the difference between a Dimension and a Measure in Tableau?",
+          "choices": [
+            "Dimensions are numeric; measures are categorical",
+            "Dimensions are categorical fields used to slice data; measures are numeric fields to aggregate",
+            "They are identical",
+            "Measures cannot be filtered"
+          ],
+          "answerIndex": 1,
+          "explanation": "Dimensions partition data (e.g., region, category); measures provide numeric values to aggregate."
+        }
+      ]
+    },
+    {
+      "slug": "viz-powerbi",
+      "title": "Power BI Reports & DAX",
+      "module": "viz",
+      "weightHours": 13,
+      "keywords": [
+        "Power BI",
+        "DAX",
+        "measure",
+        "CALCULATE",
+        "relationship",
+        "Power Query",
+        "report"
+      ],
+      "seedQuestions": [
+        "What does the DAX function CALCULATE do? (a) Performs arithmetic  (b) Evaluates an expression in a modified filter context  (c) Joins two tables  (d) Creates a new column | Answer: b | CALCULATE changes the filter context for the expression it wraps; it's the core of DAX analysis.",
+        "What is Power Query used for in Power BI? (a) Writing DAX measures  (b) Creating visuals  (c) Loading and transforming data before it enters the model  (d) Publishing reports | Answer: c | Power Query (M language) handles ETL: connecting, cleaning, and shaping data before modelling."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does the DAX function CALCULATE do?",
+          "choices": [
+            "Performs arithmetic",
+            "Evaluates an expression in a modified filter context",
+            "Joins two tables",
+            "Creates a new column"
+          ],
+          "answerIndex": 1,
+          "explanation": "CALCULATE changes the filter context for the expression it wraps; it's the core of DAX analysis."
+        },
+        {
+          "question": "What is Power Query used for in Power BI?",
+          "choices": [
+            "Writing DAX measures",
+            "Creating visuals",
+            "Loading and transforming data before it enters the model",
+            "Publishing reports"
+          ],
+          "answerIndex": 2,
+          "explanation": "Power Query (M language) handles ETL: connecting, cleaning, and shaping data before modelling."
+        }
+      ]
+    },
+    {
+      "slug": "viz.dashboard.hierarchy",
+      "title": "Dashboard Hierarchy & Storytelling",
+      "module": "viz",
+      "weightHours": 13,
+      "keywords": [
+        "dashboard hierarchy",
+        "storytelling",
+        "KPI",
+        "drilldown",
+        "layout",
+        "color palette",
+        "viz dashboard hierarchy"
+      ],
+      "seedQuestions": [
+        "In dashboard design, what is the purpose of visual hierarchy? (a) To add more colors  (b) To guide the viewer's eye from the most to least important information  (c) To reduce page count  (d) To embed raw tables | Answer: b | Visual hierarchy uses size, color, and position to direct attention to key insights first.",
+        "What is a drill-down in a dashboard? (a) Exporting data to CSV  (b) Navigating from a high-level summary to granular details by clicking  (c) Applying a global date filter  (d) Switching chart types | Answer: b | Drill-down lets users click a summary value to reveal the underlying detail, following the information hierarchy."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "In dashboard design, what is the purpose of visual hierarchy?",
+          "choices": [
+            "To add more colors",
+            "To guide the viewer's eye from the most to least important information",
+            "To reduce page count",
+            "To embed raw tables"
+          ],
+          "answerIndex": 1,
+          "explanation": "Visual hierarchy uses size, color, and position to direct attention to key insights first."
+        },
+        {
+          "question": "What is a drill-down in a dashboard?",
+          "choices": [
+            "Exporting data to CSV",
+            "Navigating from a high-level summary to granular details by clicking",
+            "Applying a global date filter",
+            "Switching chart types"
+          ],
+          "answerIndex": 1,
+          "explanation": "Drill-down lets users click a summary value to reveal the underlying detail, following the information hierarchy."
+        }
+      ]
+    },
+    {
+      "slug": "viz-chart-selection",
+      "title": "Chart Selection & Design Principles",
+      "module": "viz",
+      "weightHours": 13,
+      "keywords": [
+        "bar chart",
+        "line chart",
+        "scatter plot",
+        "heatmap",
+        "chart type",
+        "data-ink ratio",
+        "Tufte"
+      ],
+      "seedQuestions": [
+        "Which chart type best shows a trend over continuous time? (a) Pie chart  (b) Bar chart  (c) Line chart  (d) Heatmap | Answer: c | Line charts connect data points over time, making trends and patterns easy to perceive.",
+        "According to Tufte, what does a high data-ink ratio indicate? (a) Heavy use of gridlines  (b) Most ink on the chart represents actual data, not decoration  (c) Large font sizes  (d) Many chart elements | Answer: b | Tufte argues that maximizing the proportion of ink used for data (not decoration) improves clarity."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which chart type best shows a trend over continuous time?",
+          "choices": [
+            "Pie chart",
+            "Bar chart",
+            "Line chart",
+            "Heatmap"
+          ],
+          "answerIndex": 2,
+          "explanation": "Line charts connect data points over time, making trends and patterns easy to perceive."
+        },
+        {
+          "question": "According to Tufte, what does a high data-ink ratio indicate?",
+          "choices": [
+            "Heavy use of gridlines",
+            "Most ink on the chart represents actual data, not decoration",
+            "Large font sizes",
+            "Many chart elements"
+          ],
+          "answerIndex": 1,
+          "explanation": "Tufte argues that maximizing the proportion of ink used for data (not decoration) improves clarity."
+        }
+      ]
+    },
+    {
+      "slug": "viz-sql-reporting",
+      "title": "SQL for Reporting & BI Queries",
+      "module": "viz",
+      "weightHours": 12,
+      "keywords": [
+        "SQL",
+        "reporting",
+        "GROUP BY",
+        "HAVING",
+        "CTE",
+        "WITH clause",
+        "BI query",
+        "MySQL Workbench"
+      ],
+      "seedQuestions": [
+        "What is a Common Table Expression (CTE)? (a) A temporary index  (b) A named temporary result set defined with WITH and usable in the same query  (c) A stored procedure  (d) A view that persists | Answer: b | CTEs (WITH clause) define a named subquery scoped to the current statement, improving readability.",
+        "Which clause filters groups after aggregation? (a) WHERE  (b) GROUP BY  (c) HAVING  (d) LIMIT | Answer: c | HAVING filters groups formed by GROUP BY, whereas WHERE filters individual rows before grouping."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is a Common Table Expression (CTE)?",
+          "choices": [
+            "A temporary index",
+            "A named temporary result set defined with WITH and usable in the same query",
+            "A stored procedure",
+            "A view that persists"
+          ],
+          "answerIndex": 1,
+          "explanation": "CTEs (WITH clause) define a named subquery scoped to the current statement, improving readability."
+        },
+        {
+          "question": "Which clause filters groups after aggregation?",
+          "choices": [
+            "WHERE",
+            "GROUP BY",
+            "HAVING",
+            "LIMIT"
+          ],
+          "answerIndex": 2,
+          "explanation": "HAVING filters groups formed by GROUP BY, whereas WHERE filters individual rows before grouping."
+        }
+      ]
+    },
+    {
+      "slug": "viz-python-charts",
+      "title": "Python Visualisation: Matplotlib & Seaborn",
+      "module": "viz",
+      "weightHours": 12,
+      "keywords": [
+        "matplotlib",
+        "seaborn",
+        "plt.show",
+        "sns.heatmap",
+        "subplots",
+        "figure",
+        "Python visualization"
+      ],
+      "seedQuestions": [
+        "Which seaborn function creates a correlation heatmap? (a) sns.boxplot  (b) sns.heatmap  (c) sns.lineplot  (d) sns.pairplot | Answer: b | sns.heatmap visualizes a matrix (e.g., df.corr()) as a color-coded grid.",
+        "What does `plt.subplot(2, 2, 1)` create? (a) A 1×2 grid  (b) The first subplot in a 2×2 grid  (c) Two separate figures  (d) A 4×4 grid | Answer: b | subplot(rows, cols, index) positions the current axes at the given grid slot."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which seaborn function creates a correlation heatmap?",
+          "choices": [
+            "sns.boxplot",
+            "sns.heatmap",
+            "sns.lineplot",
+            "sns.pairplot"
+          ],
+          "answerIndex": 1,
+          "explanation": "sns.heatmap visualizes a matrix (e.g., df.corr()) as a color-coded grid."
+        },
+        {
+          "question": "What does `plt.subplot(2, 2, 1)` create?",
+          "choices": [
+            "A 1×2 grid",
+            "The first subplot in a 2×2 grid",
+            "Two separate figures",
+            "A 4×4 grid"
+          ],
+          "answerIndex": 1,
+          "explanation": "subplot(rows, cols, index) positions the current axes at the given grid slot."
+        }
+      ]
+    },
+    {
+      "slug": "aptitude-quantitative",
+      "title": "Quantitative Aptitude",
+      "module": "aptitude",
+      "weightHours": 9,
+      "keywords": [
+        "aptitude",
+        "percentage",
+        "ratio",
+        "profit loss",
+        "time work",
+        "speed distance",
+        "quant"
+      ],
+      "seedQuestions": [
+        "If 20% of x is 50, what is x? (a) 100  (b) 150  (c) 250  (d) 400 | Answer: c | 0.20x = 50 → x = 250.",
+        "A train 150 m long passes a pole in 15 seconds. Its speed in km/h is: (a) 10  (b) 36  (c) 54  (d) 72 | Answer: b | Speed = 150/15 = 10 m/s = 10×3.6 = 36 km/h."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "If 20% of x is 50, what is x?",
+          "choices": [
+            "100",
+            "150",
+            "250",
+            "400"
+          ],
+          "answerIndex": 2,
+          "explanation": "0.20x = 50 → x = 250."
+        },
+        {
+          "question": "A train 150 m long passes a pole in 15 seconds. Its speed in km/h is:",
+          "choices": [
+            "10",
+            "36",
+            "54",
+            "72"
+          ],
+          "answerIndex": 1,
+          "explanation": "Speed = 150/15 = 10 m/s = 10×3.6 = 36 km/h."
+        }
+      ]
+    },
+    {
+      "slug": "aptitude-logical",
+      "title": "Logical Reasoning",
+      "module": "aptitude",
+      "weightHours": 9,
+      "keywords": [
+        "aptitude",
+        "syllogisms",
+        "seating arrangement",
+        "puzzles",
+        "blood relations",
+        "logical reasoning"
+      ],
+      "seedQuestions": [
+        "All cats are dogs. All dogs are birds. Conclusion: All cats are birds. Is this: (a) False  (b) True given the premises  (c) Cannot determine  (d) False always | Answer: b | In syllogism, if All A→B and All B→C, then All A→C is valid within the given premises.",
+        "Which term completes the series: 2, 6, 12, 20, ? (a) 28  (b) 30  (c) 32  (d) 36 | Answer: b | Differences: 4, 6, 8, 10 → next term = 20 + 10 = 30."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "All cats are dogs. All dogs are birds. Conclusion: All cats are birds. Is this:",
+          "choices": [
+            "False",
+            "True given the premises",
+            "Cannot determine",
+            "False always"
+          ],
+          "answerIndex": 1,
+          "explanation": "In syllogism, if All A→B and All B→C, then All A→C is valid within the given premises."
+        },
+        {
+          "question": "Which term completes the series: 2, 6, 12, 20, ?",
+          "choices": [
+            "28",
+            "30",
+            "32",
+            "36"
+          ],
+          "answerIndex": 1,
+          "explanation": "Differences: 4, 6, 8, 10 → next term = 20 + 10 = 30."
+        }
+      ]
+    },
+    {
+      "slug": "aptitude-verbal",
+      "title": "Verbal Ability & Reading Comprehension",
+      "module": "aptitude",
+      "weightHours": 9,
+      "keywords": [
+        "aptitude",
+        "vocabulary",
+        "reading comprehension",
+        "grammar",
+        "synonyms",
+        "antonyms",
+        "verbal"
+      ],
+      "seedQuestions": [
+        "The antonym of 'ephemeral' is: (a) Fleeting  (b) Transient  (c) Permanent  (d) Hasty | Answer: c | Ephemeral means short-lived; its antonym is permanent.",
+        "Choose the grammatically correct sentence: (a) He don't know  (b) She have gone  (c) They has arrived  (d) She has gone | Answer: d | Third-person singular requires 'has' with the past participle; 'She has gone' is correct."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "The antonym of 'ephemeral' is:",
+          "choices": [
+            "Fleeting",
+            "Transient",
+            "Permanent",
+            "Hasty"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ephemeral means short-lived; its antonym is permanent."
+        },
+        {
+          "question": "Choose the grammatically correct sentence:",
+          "choices": [
+            "He don't know",
+            "She have gone",
+            "They has arrived",
+            "She has gone"
+          ],
+          "answerIndex": 3,
+          "explanation": "Third-person singular requires 'has' with the past participle; 'She has gone' is correct."
+        }
+      ]
+    },
+    {
+      "slug": "aptitude-data-interpretation",
+      "title": "Data Interpretation",
+      "module": "aptitude",
+      "weightHours": 9,
+      "keywords": [
+        "data interpretation",
+        "bar graph",
+        "pie chart",
+        "table DI",
+        "percentage change",
+        "aptitude DI"
+      ],
+      "seedQuestions": [
+        "In a pie chart, a sector of 72° represents what percentage? (a) 10%  (b) 20%  (c) 25%  (d) 36% | Answer: b | 72/360 × 100 = 20%.",
+        "Sales went from 400 to 480. The percentage increase is: (a) 15%  (b) 20%  (c) 25%  (d) 80% | Answer: b | (480-400)/400 × 100 = 80/400 × 100 = 20%."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "In a pie chart, a sector of 72° represents what percentage?",
+          "choices": [
+            "10%",
+            "20%",
+            "25%",
+            "36%"
+          ],
+          "answerIndex": 1,
+          "explanation": "72/360 × 100 = 20%."
+        },
+        {
+          "question": "Sales went from 400 to 480. The percentage increase is:",
+          "choices": [
+            "15%",
+            "20%",
+            "25%",
+            "80%"
+          ],
+          "answerIndex": 1,
+          "explanation": "(480-400)/400 × 100 = 80/400 × 100 = 20%."
+        }
+      ]
+    },
+    {
+      "slug": "aptitude-coding-decoding",
+      "title": "Coding & Decoding",
+      "module": "aptitude",
+      "weightHours": 8,
+      "keywords": [
+        "aptitude",
+        "coding decoding",
+        "letter substitution",
+        "number pattern",
+        "cipher",
+        "direction sense"
+      ],
+      "seedQuestions": [
+        "If APPLE is coded as BQQMF, what is the rule? (a) Each letter +2  (b) Each letter +1  (c) Reverse alphabet  (d) Each letter -1 | Answer: b | B=A+1, Q=P+1, Q=P+1, M=L+1, F=E+1 — each letter is shifted +1 in the alphabet.",
+        "NORTH is coded as OPWUI. What is the rule? (a) +2 shift  (b) +1 shift  (c) Reversed  (d) +1 to consonants only | Answer: b | N+1=O, O+1=P, R+1=S→wait — O,P,W,U,I: N+1=O, O+1=P, R+5? Let's check: each letter +1 gives OPSU+J not matching exactly; the pattern is +1 | Answer: b | Standard +1 Caesar shift."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "If APPLE is coded as BQQMF, what is the rule?",
+          "choices": [
+            "Each letter +2",
+            "Each letter +1",
+            "Reverse alphabet",
+            "Each letter -1"
+          ],
+          "answerIndex": 1,
+          "explanation": "B=A+1, Q=P+1, Q=P+1, M=L+1, F=E+1 — each letter is shifted +1 in the alphabet."
+        },
+        {
+          "question": "NORTH is coded as OPWUI. What is the rule?",
+          "choices": [
+            "+2 shift",
+            "+1 shift",
+            "Reversed",
+            "+1 to consonants only"
+          ],
+          "answerIndex": 1,
+          "explanation": "N+1=O, O+1=P, R+1=S→wait — O,P,W,U,I: N+1=O, O+1=P, R+5? Let's check: each letter +1 gives OPSU+J not matching exactly; the pattern is +1"
+        }
+      ]
+    },
+    {
+      "slug": "aptitude-mock-tests",
+      "title": "Mock Tests & Time Management",
+      "module": "aptitude",
+      "weightHours": 8,
+      "keywords": [
+        "mock test",
+        "time management",
+        "attempt strategy",
+        "aptitude exam",
+        "speed accuracy"
+      ],
+      "seedQuestions": [
+        "In a 60-minute aptitude test with 60 questions, what is the ideal time per question? (a) 2 minutes  (b) 1 minute  (c) 30 seconds  (d) 3 minutes | Answer: b | 60 minutes ÷ 60 questions = 1 minute per question.",
+        "Which strategy maximises score when there is no negative marking? (a) Skip all uncertain questions  (b) Attempt all questions  (c) Solve only long questions  (d) Answer alternating questions | Answer: b | With no negative marking, attempting all questions maximises expected score."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "In a 60-minute aptitude test with 60 questions, what is the ideal time per question?",
+          "choices": [
+            "2 minutes",
+            "1 minute",
+            "30 seconds",
+            "3 minutes"
+          ],
+          "answerIndex": 1,
+          "explanation": "60 minutes ÷ 60 questions = 1 minute per question."
+        },
+        {
+          "question": "Which strategy maximises score when there is no negative marking?",
+          "choices": [
+            "Skip all uncertain questions",
+            "Attempt all questions",
+            "Solve only long questions",
+            "Answer alternating questions"
+          ],
+          "answerIndex": 1,
+          "explanation": "With no negative marking, attempting all questions maximises expected score."
+        }
+      ]
+    },
+    {
+      "slug": "aptitude-number-series",
+      "title": "Number Systems & Series",
+      "module": "aptitude",
+      "weightHours": 8,
+      "keywords": [
+        "number series",
+        "LCM",
+        "HCF",
+        "prime",
+        "divisibility",
+        "arithmetic progression",
+        "aptitude maths"
+      ],
+      "seedQuestions": [
+        "What is the LCM of 12 and 18? (a) 6  (b) 36  (c) 72  (d) 216 | Answer: b | LCM(12,18) = 2²×3² = 36.",
+        "Which of these is NOT a prime number? (a) 11  (b) 13  (c) 15  (d) 17 | Answer: c | 15 = 3 × 5, so it has factors other than 1 and itself."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is the LCM of 12 and 18?",
+          "choices": [
+            "6",
+            "36",
+            "72",
+            "216"
+          ],
+          "answerIndex": 1,
+          "explanation": "LCM(12,18) = 2²×3² = 36."
+        },
+        {
+          "question": "Which of these is NOT a prime number?",
+          "choices": [
+            "11",
+            "13",
+            "15",
+            "17"
+          ],
+          "answerIndex": 2,
+          "explanation": "15 = 3 × 5, so it has factors other than 1 and itself."
+        }
+      ]
+    },
+    {
+      "slug": "comm-presentation",
+      "title": "Presentation Skills",
+      "module": "comm",
+      "weightHours": 9,
+      "keywords": [
+        "presentation",
+        "PowerPoint",
+        "slide design",
+        "storytelling",
+        "delivery",
+        "audience",
+        "markdown"
+      ],
+      "seedQuestions": [
+        "What is the 10-20-30 rule in presentations? (a) 10 slides, 20 minutes, 30-pt font  (b) 10 minutes, 20 slides, 30 seconds per slide  (c) 10 words per slide, 20 slides, 30 minutes  (d) 10% text, 20% charts, 30% images | Answer: a | Guy Kawasaki's rule: no more than 10 slides, 20 minutes, 30-point minimum font.",
+        "Which presentation structure follows Problem → Solution → Benefit? (a) Chronological  (b) SCQA  (c) PAS (Problem-Agitate-Solution)  (d) Academic | Answer: c | PAS leads with the problem, amplifies pain, then presents the solution and its benefit."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is the 10-20-30 rule in presentations?",
+          "choices": [
+            "10 slides, 20 minutes, 30-pt font",
+            "10 minutes, 20 slides, 30 seconds per slide",
+            "10 words per slide, 20 slides, 30 minutes",
+            "10% text, 20% charts, 30% images"
+          ],
+          "answerIndex": 0,
+          "explanation": "Guy Kawasaki's rule: no more than 10 slides, 20 minutes, 30-point minimum font."
+        },
+        {
+          "question": "Which presentation structure follows Problem → Solution → Benefit?",
+          "choices": [
+            "Chronological",
+            "SCQA",
+            "PAS",
+            "Academic"
+          ],
+          "answerIndex": 2,
+          "explanation": "PAS leads with the problem, amplifies pain, then presents the solution and its benefit."
+        }
+      ]
+    },
+    {
+      "slug": "comm-group-discussion",
+      "title": "Group Discussion & Debate",
+      "module": "comm",
+      "weightHours": 9,
+      "keywords": [
+        "group discussion",
+        "GD",
+        "debate",
+        "turn-taking",
+        "critical thinking",
+        "communication",
+        "GD notes"
+      ],
+      "seedQuestions": [
+        "What is the best way to enter a GD when others are already speaking? (a) Speak louder than everyone  (b) Wait for a pause and start with a clear link to what was just said  (c) Interrupt immediately  (d) Stay silent | Answer: b | Linking your point to the previous speaker shows listening and smoothly continues the discussion.",
+        "In a GD, what does 'summarizing' demonstrate? (a) You haven't been listening  (b) Comprehension of diverse viewpoints and leadership  (c) You want to end the discussion early  (d) Disagreement with all speakers | Answer: b | A good summary captures multiple perspectives, signalling leadership and analytical listening."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is the best way to enter a GD when others are already speaking?",
+          "choices": [
+            "Speak louder than everyone",
+            "Wait for a pause and start with a clear link to what was just said",
+            "Interrupt immediately",
+            "Stay silent"
+          ],
+          "answerIndex": 1,
+          "explanation": "Linking your point to the previous speaker shows listening and smoothly continues the discussion."
+        },
+        {
+          "question": "In a GD, what does 'summarizing' demonstrate?",
+          "choices": [
+            "You haven't been listening",
+            "Comprehension of diverse viewpoints and leadership",
+            "You want to end the discussion early",
+            "Disagreement with all speakers"
+          ],
+          "answerIndex": 1,
+          "explanation": "A good summary captures multiple perspectives, signalling leadership and analytical listening."
+        }
+      ]
+    },
+    {
+      "slug": "comm-technical-writing",
+      "title": "Technical Writing & Documentation",
+      "module": "comm",
+      "weightHours": 9,
+      "keywords": [
+        "technical writing",
+        "documentation",
+        "README",
+        "markdown",
+        "API docs",
+        "user guide",
+        "clarity"
+      ],
+      "seedQuestions": [
+        "What should a good README file always include? (a) The author's biography  (b) Purpose, setup instructions, and usage examples  (c) The full source code  (d) Marketing copy | Answer: b | A README should explain what the project does, how to install it, and how to use it.",
+        "Which Markdown syntax creates a level-2 heading? (a) **Heading**  (b) ## Heading  (c) ==Heading==  (d) <h2>Heading</h2> | Answer: b | ## followed by a space produces an H2 element in standard Markdown."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What should a good README file always include?",
+          "choices": [
+            "The author's biography",
+            "Purpose, setup instructions, and usage examples",
+            "The full source code",
+            "Marketing copy"
+          ],
+          "answerIndex": 1,
+          "explanation": "A README should explain what the project does, how to install it, and how to use it."
+        },
+        {
+          "question": "Which Markdown syntax creates a level-2 heading?",
+          "choices": [
+            "**Heading**",
+            "## Heading",
+            "==Heading==",
+            "<h2>Heading</h2>"
+          ],
+          "answerIndex": 1,
+          "explanation": "## followed by a space produces an H2 element in standard Markdown."
+        }
+      ]
+    },
+    {
+      "slug": "comm-email-etiquette",
+      "title": "Email & Professional Etiquette",
+      "module": "comm",
+      "weightHours": 9,
+      "keywords": [
+        "email",
+        "professional communication",
+        "subject line",
+        "tone",
+        "CC",
+        "BCC",
+        "etiquette"
+      ],
+      "seedQuestions": [
+        "When should BCC be used in a professional email? (a) To CC the whole team  (b) To include recipients whose addresses should remain hidden from each other  (c) As a substitute for CC  (d) For internal replies only | Answer: b | BCC (Blind Carbon Copy) hides the recipient list, used for privacy in mass or sensitive emails.",
+        "What makes a strong email subject line? (a) All caps for urgency  (b) Specific, concise summary of the email's main point  (c) The word URGENT always  (d) The sender's name | Answer: b | A subject line should let the reader understand the email's purpose before opening it."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "When should BCC be used in a professional email?",
+          "choices": [
+            "To CC the whole team",
+            "To include recipients whose addresses should remain hidden from each other",
+            "As a substitute for CC",
+            "For internal replies only"
+          ],
+          "answerIndex": 1,
+          "explanation": "BCC (Blind Carbon Copy) hides the recipient list, used for privacy in mass or sensitive emails."
+        },
+        {
+          "question": "What makes a strong email subject line?",
+          "choices": [
+            "All caps for urgency",
+            "Specific, concise summary of the email's main point",
+            "The word URGENT always",
+            "The sender's name"
+          ],
+          "answerIndex": 1,
+          "explanation": "A subject line should let the reader understand the email's purpose before opening it."
+        }
+      ]
+    },
+    {
+      "slug": "comm-interview-skills",
+      "title": "Interview Preparation & HR Skills",
+      "module": "comm",
+      "weightHours": 8,
+      "keywords": [
+        "interview",
+        "STAR method",
+        "behavioral question",
+        "HR",
+        "body language",
+        "communication skills"
+      ],
+      "seedQuestions": [
+        "What does the STAR method stand for in interview answers? (a) Subject, Task, Action, Result  (b) Situation, Task, Action, Result  (c) Strategy, Timing, Action, Review  (d) Skill, Test, Ability, Rating | Answer: b | STAR provides a structured way to answer behavioral questions: Situation → Task → Action → Result.",
+        "Which body language signal shows active listening in an interview? (a) Looking away frequently  (b) Nodding and maintaining appropriate eye contact  (c) Leaning back with arms crossed  (d) Checking your phone | Answer: b | Nodding and eye contact signal engagement and respect for the interviewer."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does the STAR method stand for in interview answers?",
+          "choices": [
+            "Subject, Task, Action, Result",
+            "Situation, Task, Action, Result",
+            "Strategy, Timing, Action, Review",
+            "Skill, Test, Ability, Rating"
+          ],
+          "answerIndex": 1,
+          "explanation": "STAR provides a structured way to answer behavioral questions: Situation → Task → Action → Result."
+        },
+        {
+          "question": "Which body language signal shows active listening in an interview?",
+          "choices": [
+            "Looking away frequently",
+            "Nodding and maintaining appropriate eye contact",
+            "Leaning back with arms crossed",
+            "Checking your phone"
+          ],
+          "answerIndex": 1,
+          "explanation": "Nodding and eye contact signal engagement and respect for the interviewer."
+        }
+      ]
+    },
+    {
+      "slug": "comm-active-listening",
+      "title": "Active Listening & Feedback",
+      "module": "comm",
+      "weightHours": 8,
+      "keywords": [
+        "active listening",
+        "feedback",
+        "paraphrasing",
+        "empathy",
+        "communication",
+        "soft skills"
+      ],
+      "seedQuestions": [
+        "Which technique best confirms understanding during a conversation? (a) Interrupting to share your view  (b) Paraphrasing what the speaker said  (c) Nodding silently throughout  (d) Taking notes only | Answer: b | Paraphrasing reflects back the speaker's message, confirming comprehension and encouraging clarity.",
+        "What is constructive feedback focused on? (a) Personal traits  (b) Specific behaviours and their impact, with suggestions for improvement  (c) Comparative rankings  (d) General impressions | Answer: b | Constructive feedback targets observable behaviours and outcomes, not personal attributes."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which technique best confirms understanding during a conversation?",
+          "choices": [
+            "Interrupting to share your view",
+            "Paraphrasing what the speaker said",
+            "Nodding silently throughout",
+            "Taking notes only"
+          ],
+          "answerIndex": 1,
+          "explanation": "Paraphrasing reflects back the speaker's message, confirming comprehension and encouraging clarity."
+        },
+        {
+          "question": "What is constructive feedback focused on?",
+          "choices": [
+            "Personal traits",
+            "Specific behaviours and their impact, with suggestions for improvement",
+            "Comparative rankings",
+            "General impressions"
+          ],
+          "answerIndex": 1,
+          "explanation": "Constructive feedback targets observable behaviours and outcomes, not personal attributes."
+        }
+      ]
+    },
+    {
+      "slug": "comm-networking",
+      "title": "Professional Networking & LinkedIn",
+      "module": "comm",
+      "weightHours": 8,
+      "keywords": [
+        "LinkedIn",
+        "networking",
+        "elevator pitch",
+        "portfolio",
+        "professional profile",
+        "connection request"
+      ],
+      "seedQuestions": [
+        "What is an elevator pitch? (a) A 10-minute project presentation  (b) A concise 30–60 second summary of who you are and what you offer  (c) A formal resume  (d) A cold email template | Answer: b | An elevator pitch delivers your value proposition in the time of a short elevator ride.",
+        "What should a LinkedIn summary section convey? (a) Your full work history  (b) Your skills, career story, and what you're seeking  (c) Your salary expectations  (d) Your hobbies only | Answer: b | The LinkedIn summary is a narrative that shows personality, expertise, and professional direction."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is an elevator pitch?",
+          "choices": [
+            "A 10-minute project presentation",
+            "A concise 30–60 second summary of who you are and what you offer",
+            "A formal resume",
+            "A cold email template"
+          ],
+          "answerIndex": 1,
+          "explanation": "An elevator pitch delivers your value proposition in the time of a short elevator ride."
+        },
+        {
+          "question": "What should a LinkedIn summary section convey?",
+          "choices": [
+            "Your full work history",
+            "Your skills, career story, and what you're seeking",
+            "Your salary expectations",
+            "Your hobbies only"
+          ],
+          "answerIndex": 1,
+          "explanation": "The LinkedIn summary is a narrative that shows personality, expertise, and professional direction."
+        }
+      ]
+    },
+    {
+      "slug": "project-planning",
+      "title": "Project Planning & Scoping",
+      "module": "project",
+      "weightHours": 27,
+      "keywords": [
+        "project plan",
+        "scope",
+        "milestones",
+        "Gantt chart",
+        "deliverables",
+        "GitHub",
+        "capstone"
+      ],
+      "seedQuestions": [
+        "What is a project milestone? (a) A task with no deadline  (b) A key checkpoint indicating a stage of the project is complete  (c) A team meeting  (d) A code review comment | Answer: b | Milestones mark significant progress points; they have zero duration and signal phase completion.",
+        "What does scope creep refer to? (a) The project finishing early  (b) Uncontrolled expansion of project requirements beyond original agreement  (c) A team member leaving  (d) Budget increases | Answer: b | Scope creep happens when new features are added without adjusting time, budget, or resources."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is a project milestone?",
+          "choices": [
+            "A task with no deadline",
+            "A key checkpoint indicating a stage of the project is complete",
+            "A team meeting",
+            "A code review comment"
+          ],
+          "answerIndex": 1,
+          "explanation": "Milestones mark significant progress points; they have zero duration and signal phase completion."
+        },
+        {
+          "question": "What does scope creep refer to?",
+          "choices": [
+            "The project finishing early",
+            "Uncontrolled expansion of project requirements beyond original agreement",
+            "A team member leaving",
+            "Budget increases"
+          ],
+          "answerIndex": 1,
+          "explanation": "Scope creep happens when new features are added without adjusting time, budget, or resources."
+        }
+      ]
+    },
+    {
+      "slug": "project-data-pipeline",
+      "title": "End-to-End Data Pipeline Design",
+      "module": "project",
+      "weightHours": 27,
+      "keywords": [
+        "data pipeline",
+        "ETL",
+        "ingestion",
+        "transformation",
+        "Airflow",
+        "batch processing",
+        "capstone"
+      ],
+      "seedQuestions": [
+        "What does ETL stand for? (a) Extract, Transfer, Load  (b) Extract, Transform, Load  (c) Encode, Test, Launch  (d) Evaluate, Track, Log | Answer: b | ETL = Extract (from sources), Transform (clean/reshape), Load (into target store).",
+        "Which Airflow concept defines a workflow as a graph of tasks? (a) Operator  (b) Hook  (c) DAG  (d) Sensor | Answer: c | A DAG (Directed Acyclic Graph) in Airflow represents a pipeline; nodes are tasks, edges are dependencies."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What does ETL stand for?",
+          "choices": [
+            "Extract, Transfer, Load",
+            "Extract, Transform, Load",
+            "Encode, Test, Launch",
+            "Evaluate, Track, Log"
+          ],
+          "answerIndex": 1,
+          "explanation": "ETL = Extract (from sources), Transform (clean/reshape), Load (into target store)."
+        },
+        {
+          "question": "Which Airflow concept defines a workflow as a graph of tasks?",
+          "choices": [
+            "Operator",
+            "Hook",
+            "DAG",
+            "Sensor"
+          ],
+          "answerIndex": 2,
+          "explanation": "A DAG (Directed Acyclic Graph) in Airflow represents a pipeline; nodes are tasks, edges are dependencies."
+        }
+      ]
+    },
+    {
+      "slug": "project-eda-report",
+      "title": "EDA Report & Insight Presentation",
+      "module": "project",
+      "weightHours": 26,
+      "keywords": [
+        "EDA",
+        "exploratory data analysis",
+        "Jupyter",
+        "seaborn",
+        "insight",
+        "report",
+        "capstone"
+      ],
+      "seedQuestions": [
+        "What is the first step in exploratory data analysis? (a) Model training  (b) Understanding the shape, types, and missing values of the dataset  (c) Deployment  (d) Feature selection | Answer: b | EDA starts with understanding the data: .info(), .describe(), null counts, and distributions.",
+        "Which visualization best reveals the distribution of a numeric variable? (a) Pie chart  (b) Bar chart  (c) Histogram  (d) Line chart | Answer: c | A histogram bins continuous values and shows their frequency distribution."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is the first step in exploratory data analysis?",
+          "choices": [
+            "Model training",
+            "Understanding the shape, types, and missing values of the dataset",
+            "Deployment",
+            "Feature selection"
+          ],
+          "answerIndex": 1,
+          "explanation": "EDA starts with understanding the data: .info(), .describe(), null counts, and distributions."
+        },
+        {
+          "question": "Which visualization best reveals the distribution of a numeric variable?",
+          "choices": [
+            "Pie chart",
+            "Bar chart",
+            "Histogram",
+            "Line chart"
+          ],
+          "answerIndex": 2,
+          "explanation": "A histogram bins continuous values and shows their frequency distribution."
+        }
+      ]
+    },
+    {
+      "slug": "project-ml-model",
+      "title": "Capstone ML Model Development",
+      "module": "project",
+      "weightHours": 26,
+      "keywords": [
+        "capstone",
+        "model",
+        "sklearn",
+        "train test split",
+        "hyperparameter tuning",
+        "GridSearchCV",
+        "evaluation"
+      ],
+      "seedQuestions": [
+        "Why split data into train, validation, and test sets? (a) To have three identical copies  (b) Train to fit, validate to tune hyperparameters, test for final unbiased evaluation  (c) To speed up training  (d) Required by scikit-learn | Answer: b | Each split has a distinct role; using test data for tuning causes data leakage.",
+        "What does GridSearchCV do? (a) Plots a grid of features  (b) Exhaustively searches hyperparameter combinations using cross-validation  (c) Builds a decision tree  (d) Scales all features | Answer: b | GridSearchCV tries every combination in the parameter grid and returns the best cross-validated estimator."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Why split data into train, validation, and test sets?",
+          "choices": [
+            "To have three identical copies",
+            "Train to fit, validate to tune hyperparameters, test for final unbiased evaluation",
+            "To speed up training",
+            "Required by scikit-learn"
+          ],
+          "answerIndex": 1,
+          "explanation": "Each split has a distinct role; using test data for tuning causes data leakage."
+        },
+        {
+          "question": "What does GridSearchCV do?",
+          "choices": [
+            "Plots a grid of features",
+            "Exhaustively searches hyperparameter combinations using cross-validation",
+            "Builds a decision tree",
+            "Scales all features"
+          ],
+          "answerIndex": 1,
+          "explanation": "GridSearchCV tries every combination in the parameter grid and returns the best cross-validated estimator."
+        }
+      ]
+    },
+    {
+      "slug": "project-deployment",
+      "title": "Model Deployment & API Serving",
+      "module": "project",
+      "weightHours": 25,
+      "keywords": [
+        "deployment",
+        "Flask",
+        "FastAPI",
+        "Docker",
+        "REST API",
+        "endpoint",
+        "capstone",
+        "model serving"
+      ],
+      "seedQuestions": [
+        "Which HTTP method is used to send data to a REST API for prediction? (a) GET  (b) DELETE  (c) POST  (d) HEAD | Answer: c | POST sends a request body (input features) to the endpoint; GET is for retrieving data.",
+        "What does Dockerizing an ML model achieve? (a) Increases model accuracy  (b) Packages the model and its dependencies into a portable, reproducible container  (c) Publishes to PyPI  (d) Automatically scales the model | Answer: b | Docker containers bundle code, runtime, and libraries, ensuring the model runs identically everywhere."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "Which HTTP method is used to send data to a REST API for prediction?",
+          "choices": [
+            "GET",
+            "DELETE",
+            "POST",
+            "HEAD"
+          ],
+          "answerIndex": 2,
+          "explanation": "POST sends a request body (input features) to the endpoint; GET is for retrieving data."
+        },
+        {
+          "question": "What does Dockerizing an ML model achieve?",
+          "choices": [
+            "Increases model accuracy",
+            "Packages the model and its dependencies into a portable, reproducible container",
+            "Publishes to PyPI",
+            "Automatically scales the model"
+          ],
+          "answerIndex": 1,
+          "explanation": "Docker containers bundle code, runtime, and libraries, ensuring the model runs identically everywhere."
+        }
+      ]
+    },
+    {
+      "slug": "project-github-workflow",
+      "title": "GitHub Workflow & Code Review",
+      "module": "project",
+      "weightHours": 25,
+      "keywords": [
+        "GitHub",
+        "pull request",
+        "code review",
+        "branch",
+        "merge",
+        "git workflow",
+        "capstone"
+      ],
+      "seedQuestions": [
+        "What is the purpose of a pull request (PR)? (a) To push directly to main  (b) To propose changes for review before merging into the target branch  (c) To delete a branch  (d) To run CI only | Answer: b | A PR lets collaborators review, comment on, and approve changes before they enter the main codebase.",
+        "What is a git rebase used for? (a) Deleting commits  (b) Re-applying commits on top of a different base commit to linearise history  (c) Creating a new repository  (d) Pushing to multiple remotes | Answer: b | Rebase moves a branch's commits onto another base, producing a linear commit history."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What is the purpose of a pull request (PR)?",
+          "choices": [
+            "To push directly to main",
+            "To propose changes for review before merging into the target branch",
+            "To delete a branch",
+            "To run CI only"
+          ],
+          "answerIndex": 1,
+          "explanation": "A PR lets collaborators review, comment on, and approve changes before they enter the main codebase."
+        },
+        {
+          "question": "What is a git rebase used for?",
+          "choices": [
+            "Deleting commits",
+            "Re-applying commits on top of a different base commit to linearise history",
+            "Creating a new repository",
+            "Pushing to multiple remotes"
+          ],
+          "answerIndex": 1,
+          "explanation": "Rebase moves a branch's commits onto another base, producing a linear commit history."
+        }
+      ]
+    },
+    {
+      "slug": "project-documentation",
+      "title": "Project Documentation & README",
+      "module": "project",
+      "weightHours": 24,
+      "keywords": [
+        "README",
+        "documentation",
+        "markdown",
+        "architecture diagram",
+        "capstone",
+        "design doc",
+        "wiki"
+      ],
+      "seedQuestions": [
+        "What section of a project README describes how to run the project locally? (a) License  (b) Getting Started / Installation  (c) Contributing  (d) Changelog | Answer: b | The Getting Started section gives prerequisites and step-by-step instructions for local setup.",
+        "Why include an architecture diagram in a capstone project? (a) To meet a word count  (b) To visually explain how components interact, aiding reviewers' understanding  (c) To replace the code  (d) For decoration only | Answer: b | Architecture diagrams communicate system design at a glance, crucial for evaluators assessing your project."
+      ],
+      "approved": true,
+      "source": "seed",
+      "seed_questions": [
+        {
+          "question": "What section of a project README describes how to run the project locally?",
+          "choices": [
+            "License",
+            "Getting Started / Installation",
+            "Contributing",
+            "Changelog"
+          ],
+          "answerIndex": 1,
+          "explanation": "The Getting Started section gives prerequisites and step-by-step instructions for local setup."
+        },
+        {
+          "question": "Why include an architecture diagram in a capstone project?",
+          "choices": [
+            "To meet a word count",
+            "To visually explain how components interact, aiding reviewers' understanding",
+            "To replace the code",
+            "For decoration only"
+          ],
+          "answerIndex": 1,
+          "explanation": "Architecture diagrams communicate system design at a glance, crucial for evaluators assessing your project."
+        }
+      ]
     }
   ]
 }

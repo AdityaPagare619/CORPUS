@@ -1,19 +1,32 @@
-# dependencies
+# ── dependencies ────────────────────────────────────────────
 node_modules/
 
-# build output
+# ── build output & caches ───────────────────────────────────
 dist/
 build/
 coverage/
+*.tsbuildinfo
+.vercel/
+supabase/.temp/
 
-# environment / secrets — NEVER commit
+# ── environment / secrets — NEVER commit ────────────────────
 .env
 .env.*
 !.env.example
 
-# editor noise
+# ── local-only workspace (dev probes, scratch captures, copies of
+#    third-party competition text). Kept on disk, never published.
+.local/
+.tmp-*
+# local ops/smoke scripts and screenshots are not published
+scripts/
+docs/screenshots/
+
+# ── editor / OS noise ───────────────────────────────────────
 .DS_Store
+Thumbs.db
 *.log
 
-# NOTE: `.kiro/` is intentionally NOT ignored. It is committed at repo root
-# (specs, steering, hooks). Kiroween disqualification guard: `gitignore-guard`.
+# NOTE: `.kiro/` is intentionally NOT ignored. It is committed at the repo
+# root (specs, steering, hooks, agents). The `gitignore-guard` hook in
+# .kiro/hooks/corpus-guards.json blocks any rule that would ignore it.

@@ -1,0 +1,53 @@
+# CORPUS Supabase project configuration (local; Packet-1B).
+# NOT applied to any remote project by this change. No secrets live here.
+project_id = "corpus"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+# Local edge-runtime sandbox settings.
+[edge_runtime]
+policy = "per_worker"
+
+# ---------------------------------------------------------------------------
+# Edge Functions
+#
+# verify_jwt = false  -> platform does NOT verify a Supabase JWT; the function
+#                        performs its own auth (Supabase JWT via
+#                        supabase.auth.admin.getUser OR a scoped `cpk_...`
+#                        token whose sha256 hash matches a non-revoked
+#                        mcp_tokens row with the required read/write scope).
+# verify_jwt = true   -> platform verifies a Supabase JWT before invoking;
+#                        the function re-verifies and derives the user id.
+# ---------------------------------------------------------------------------
+
+# ingest is a capture endpoint called by local daemons / clippers that present
+# either a Supabase JWT or a scoped cpk_ token; custom auth is done in-function.
+[functions.ingest]
+verify_jwt = false
+
+# mcp is a Streamable-HTTP JSON-RPC endpoint authenticated with a scoped
+# `Authorization: Bearer cpk_...` token or a Supabase JWT; auth done in-function.
+[functions.mcp]
+verify_jwt = false
+
+# synthesize (Close the Day AI compiler): Supabase JWT required.
+[functions.synthesize]
+verify_jwt = true
+
+# verify (20-second conceptual check): Supabase JWT required.
+[functions.verify]
+verify_jwt = true
+
+# purge (right to erase): Supabase JWT required; runs SECURITY DEFINER purge_user().
+[functions.purge]
+verify_jwt = true

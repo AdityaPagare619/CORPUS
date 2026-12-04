@@ -1,7 +1,7 @@
 // SilverArtifact — content-addressed, versioned artifact entity keyed by
 // content_hash + lineage_key (silver layer of the medallion contract).
 import { z } from 'zod';
-import { ArtifactKindSchema, NormalizedItemMetaSchema, TsSchema } from './normalized-item';
+import { ArtifactKindSchema, NormalizedItemMetaSchema, TsSchema } from './normalized-item.ts';
 
 export const ContentHashSchema = z
   .string()

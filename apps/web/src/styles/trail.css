@@ -1,0 +1,304 @@
+/* =========================================================================
+   TODAY'S TRAIL — Living Desk left rail (features/desk/TodayTrail.tsx)
+   Tokens live on .trail-rail (below <body data-theme>) so dark overrides
+   cascade correctly. Inks were tuned for >= 4.5:1 on their own tint.
+   ========================================================================= */
+
+/* ---- layout: rail 330–380px, kept column-aligned with the medallion strip --- */
+@media (min-width: 1200px) {
+  .desk-grid.desk-grid--bounded, .medallion-strip { grid-template-columns: minmax(330px, 360px) minmax(400px, 43fr) minmax(300px, 30fr); }
+  .desk-grid--bounded > .trail-rail .trail-list { min-height: 0; max-height: none; }
+}
+@media (min-width: 1440px) {
+  .desk-grid.desk-grid--bounded, .medallion-strip { grid-template-columns: minmax(350px, 380px) minmax(460px, 43fr) minmax(340px, 30fr); }
+}
+@media (max-width: 1199px) {
+  .desk-grid { grid-template-columns: minmax(320px, .85fr) minmax(0, 1.4fr); }
+  .desk-grid > .fs-rail, .desk-grid > .sticky-rail { grid-column: 1 / -1; }
+}
+@media (max-width: 850px) {
+  .desk-grid { grid-template-columns: 1fr; }
+}
+
+.trail-rail {
+  container-type: inline-size;
+  display: flex; flex-direction: column;
+  --trail-meta: var(--ink-secondary);
+  /* type stamps (light) */
+  --t-video-bg: #FCE8E6; --t-video-ink: #C62828; --t-video-line: #F2B8B5;
+  --t-notebook-bg: #FFF1E0; --t-notebook-ink: #A9480F; --t-notebook-line: #F2C694;
+  --t-python-bg: #E6F0FA; --t-python-ink: #1D5B9B; --t-python-line: #B5D1EC;
+  --t-sql-bg: #FBF3DC; --t-sql-ink: #865A00; --t-sql-line: #EBD28C;
+  --t-shell-bg: #EAE8E1; --t-shell-ink: #2C2A25; --t-shell-line: #C8C3B6;
+  --t-fail-bg: #FCEAE8; --t-fail-ink: #B63E2E; --t-fail-line: #EDBAB1;
+  --t-pdf-bg: #F9E8EC; --t-pdf-ink: #9E2A47; --t-pdf-line: #E6B8C4;
+  --t-image-bg: #E4F3F2; --t-image-ink: #176B69; --t-image-line: #AED9D7;
+  --t-java-bg: #F4EAE4; --t-java-ink: #8C3B1E; --t-java-line: #DEC0B0;
+  --t-note-bg: #EFEAF6; --t-note-ink: #5F4B8B; --t-note-line: #CFC2E3;
+  --t-mcp-bg: #E5EEF4; --t-mcp-ink: #234E70; --t-mcp-line: #B3CCE0;
+  --t-data-bg: #E9EEE6; --t-data-ink: #3E5A35; --t-data-line: #C5D3BE;
+  --t-file-bg: #EFEBE3; --t-file-ink: #4F4A40; --t-file-line: #D2CABA;
+  /* honesty pills (light) */
+  --h-verified-bg: #E4F0E8; --h-verified-ink: #24573F; --h-verified-line: #B9D8C5;
+  --h-borrowed-bg: #FBF0DC; --h-borrowed-ink: #8F520A; --h-borrowed-line: #EBCB97;
+  --h-passive-bg: #EFEAF6; --h-passive-ink: #5C4780; --h-passive-line: #D3C7E6;
+  --h-failed-bg: #FAE7E4; --h-failed-ink: #A3361F; --h-failed-line: #EDBAB1;
+  --h-claimed-bg: #EFEBE3; --h-claimed-ink: #4F4A40; --h-claimed-line: #D2CABA;
+  --h-unrun-bg: transparent; --h-unrun-ink: #57534A; --h-unrun-line: #C2B9A6;
+  --h-noted-bg: #F1EDE4; --h-noted-ink: #57534A; --h-noted-line: #D8D0C0;
+}
+[data-theme="dark"] .trail-rail {
+  --t-video-bg: #3A1B1A; --t-video-ink: #FF6B6B; --t-video-line: #6E2C2A;
+  --t-notebook-bg: #352315; --t-notebook-ink: #FF9D5C; --t-notebook-line: #663E1E;
+  --t-python-bg: #18293B; --t-python-ink: #6CB4FF; --t-python-line: #2A4A6B;
+  --t-sql-bg: #332912; --t-sql-ink: #F0B94B; --t-sql-line: #614C1D;
+  --t-shell-bg: #272A28; --t-shell-ink: #E2DFD5; --t-shell-line: #464C48;
+  --t-fail-bg: #3B2724; --t-fail-ink: #F28A77; --t-fail-line: #6A3A33;
+  --t-pdf-bg: #361922; --t-pdf-ink: #F27999; --t-pdf-line: #632B3C;
+  --t-image-bg: #152E2E; --t-image-ink: #5FD4CF; --t-image-line: #265453;
+  --t-java-bg: #332018; --t-java-ink: #E88B66; --t-java-line: #5E3828;
+  --t-note-bg: #272136; --t-note-ink: #B59CE8; --t-note-line: #493C66;
+  --t-mcp-bg: #182936; --t-mcp-ink: #6EB5E8; --t-mcp-line: #2C4E69;
+  --t-data-bg: #1F2A1E; --t-data-ink: #A7D49A; --t-data-line: #3A4D37;
+  --t-file-bg: #272A28; --t-file-ink: #D6D2C8; --t-file-line: #464C48;
+  --h-verified-bg: #1E332A; --h-verified-ink: #7EE2B4; --h-verified-line: #2F5444;
+  --h-borrowed-bg: #3A2D1B; --h-borrowed-ink: #F8BD61; --h-borrowed-line: #5E4826;
+  --h-passive-bg: #302A3C; --h-passive-ink: #CDBDF0; --h-passive-line: #4A3F5E;
+  --h-failed-bg: #3B2724; --h-failed-ink: #F7988A; --h-failed-line: #6A3A33;
+  --h-claimed-bg: #2A2D2A; --h-claimed-ink: #D6D2C8; --h-claimed-line: #464C48;
+  --h-unrun-bg: transparent; --h-unrun-ink: #C1BCB0; --h-unrun-line: #555E56;
+  --h-noted-bg: #252826; --h-noted-ink: #C1BCB0; --h-noted-line: #3F4541;
+}
+
+/* per-type stamp binding */
+.trail-rail .type-video { --stamp-bg: var(--t-video-bg); --stamp-ink: var(--t-video-ink); --stamp-line: var(--t-video-line); }
+.trail-rail .type-notebook { --stamp-bg: var(--t-notebook-bg); --stamp-ink: var(--t-notebook-ink); --stamp-line: var(--t-notebook-line); }
+.trail-rail .type-python { --stamp-bg: var(--t-python-bg); --stamp-ink: var(--t-python-ink); --stamp-line: var(--t-python-line); }
+.trail-rail .type-sql { --stamp-bg: var(--t-sql-bg); --stamp-ink: var(--t-sql-ink); --stamp-line: var(--t-sql-line); }
+.trail-rail .type-shell { --stamp-bg: var(--t-shell-bg); --stamp-ink: var(--t-shell-ink); --stamp-line: var(--t-shell-line); }
+.trail-rail .type-shell.is-failed { --stamp-bg: var(--t-fail-bg); --stamp-ink: var(--t-fail-ink); --stamp-line: var(--t-fail-line); }
+.trail-rail .type-pdf { --stamp-bg: var(--t-pdf-bg); --stamp-ink: var(--t-pdf-ink); --stamp-line: var(--t-pdf-line); }
+.trail-rail .type-image { --stamp-bg: var(--t-image-bg); --stamp-ink: var(--t-image-ink); --stamp-line: var(--t-image-line); }
+.trail-rail .type-java { --stamp-bg: var(--t-java-bg); --stamp-ink: var(--t-java-ink); --stamp-line: var(--t-java-line); }
+.trail-rail .type-note { --stamp-bg: var(--t-note-bg); --stamp-ink: var(--t-note-ink); --stamp-line: var(--t-note-line); }
+.trail-rail .type-mcp { --stamp-bg: var(--t-mcp-bg); --stamp-ink: var(--t-mcp-ink); --stamp-line: var(--t-mcp-line); }
+.trail-rail .type-data { --stamp-bg: var(--t-data-bg); --stamp-ink: var(--t-data-ink); --stamp-line: var(--t-data-line); }
+.trail-rail .type-file { --stamp-bg: var(--t-file-bg); --stamp-ink: var(--t-file-ink); --stamp-line: var(--t-file-line); }
+
+/* ---- header ---------------------------------------------------------------- */
+.trail-controls { position: relative; z-index: 4; background: var(--bg-sheet); transition: box-shadow .16s var(--ease); }
+.trail-rail[data-scrolled="true"] .trail-controls { box-shadow: 0 8px 12px -10px rgba(28,27,24,.35); }
+.trail-head { padding: 16px 16px 12px; border-bottom: 1px solid var(--hairline); }
+.trail-eyebrow { display: block; color: var(--ink-secondary); font: 500 11px/1.3 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+.trail-title-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 4px; }
+.trail-title-row h2 { margin: 0; color: var(--ink-primary); font: 400 25px/1.1 var(--font-display); }
+.trail-count { flex: none; padding: 3px 9px; border: 1px solid var(--hairline-strong); border-radius: 999px; color: var(--ink-secondary); font: 500 12px/1.3 var(--font-ui); white-space: nowrap; }
+
+/* ---- filter tally (count above label: fits 5 tabs in 330px) --------------- */
+.trail-tally { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; padding: 10px 10px; border-bottom: 1px solid var(--hairline); }
+.trail-tally button {
+  min-height: 46px; display: grid; justify-items: center; align-content: center; gap: 1px; padding: 4px 1px;
+  border: 1px solid transparent; border-radius: 8px; background: transparent; color: var(--ink-secondary);
+  font: 500 13px/1.2 var(--font-ui); cursor: pointer; transition: background .14s var(--ease), border-color .14s var(--ease);
+}
+.trail-tally button b { color: var(--ink-primary); font: 600 15px/1.1 var(--font-mono); }
+.trail-tally button span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.trail-tally button:hover { background: var(--bg-inset); }
+.trail-tally button[aria-pressed="true"] { border-color: var(--hairline-strong); background: var(--bg-inset); color: var(--ink-primary); }
+.trail-tally button.is-zero:not([aria-pressed="true"]) { opacity: .55; }
+.trail-tally .tally-unmapped:not(.is-zero) b,
+.trail-tally .tally-unmapped:not(.is-zero) span { color: var(--h-borrowed-ink); }
+.trail-tally .tally-errors:not(.is-zero) b { color: var(--h-failed-ink); }
+
+/* ---- toolbar: mode switcher + single sort + search ------------------------ */
+.trail-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px 10px; border-bottom: 1px solid var(--hairline); }
+.trail-modes { display: inline-flex; overflow: hidden; border: 1px solid var(--hairline-strong); border-radius: 8px; }
+.trail-modes button { min-height: 34px; padding: 0 10px; border: 0; border-right: 1px solid var(--hairline); background: transparent; color: var(--ink-secondary); font: 500 13px/1 var(--font-ui); cursor: pointer; }
+.trail-modes button:last-child { border-right: 0; }
+.trail-modes button:hover { color: var(--ink-primary); background: var(--bg-inset); }
+.trail-modes button[aria-pressed="true"] { background: var(--ink-primary); color: var(--bg-sheet); }
+.trail-sort, .trail-search-toggle {
+  min-height: 34px; display: inline-flex; align-items: center; justify-content: center; gap: 4px; padding: 0 10px;
+  border: 1px solid var(--hairline-strong); border-radius: 8px; background: transparent; color: var(--ink-primary);
+  font: 500 13px/1 var(--font-ui); cursor: pointer;
+}
+.trail-sort { margin-left: auto; }
+.trail-search-toggle { width: 34px; padding: 0; color: var(--ink-secondary); }
+.trail-sort:hover, .trail-search-toggle:hover, .trail-search-toggle.is-open { border-color: var(--blue); color: var(--blue); }
+.trail-search { display: flex; align-items: center; gap: 8px; margin: 8px 10px 10px; padding: 0 10px; border: 1px solid var(--hairline-strong); border-radius: 8px; background: var(--bg-raised); color: var(--ink-secondary); }
+.trail-search input { flex: 1; min-width: 0; min-height: 34px; border: 0; outline: 0; background: transparent; color: var(--ink-primary); font: 400 13px var(--font-ui); }
+.trail-search:focus-within { border-color: var(--blue); }
+
+/* ---- list ------------------------------------------------------------------ */
+.trail-list {
+  position: relative; flex: 1; min-height: 300px; max-height: min(680px, calc(100vh - 250px));
+  overflow-y: auto; overscroll-behavior: contain; padding: 0 10px 14px;
+  scrollbar-width: thin; scrollbar-color: var(--hairline-strong) transparent;
+}
+.trail-list::-webkit-scrollbar { width: 8px; }
+.trail-list::-webkit-scrollbar-thumb { border: 2px solid var(--bg-sheet); border-radius: 8px; background: var(--hairline-strong); }
+.trail-group + .trail-group { margin-top: 6px; }
+.trail-group-head {
+  position: sticky; top: 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 12px 4px 4px; background: var(--bg-sheet); color: var(--ink-secondary);
+}
+.trail-group-label { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
+.trail-group-label b { font: 700 12px/1.2 var(--font-ui); letter-spacing: .06em; text-transform: uppercase; }
+.trail-group-label em { font: 500 12px/1.2 var(--font-ui); font-style: normal; white-space: nowrap; }
+.trail-group-head small { flex: none; color: var(--ink-secondary); font: 500 12px/1.2 var(--font-ui); white-space: nowrap; }
+.trail-group-dot { width: 9px; height: 9px; flex: none; border: 1px solid var(--stamp-line, var(--hairline-strong)); border-radius: 50%; background: var(--stamp-ink, var(--blue)); }
+.trail-group-dot.is-module { background: var(--blue); border-color: var(--blue); }
+
+/* ---- card ------------------------------------------------------------------ */
+.trail-card {
+  position: relative; display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 12px;
+  margin-top: 8px; padding: 12px 14px; border: 1px solid var(--hairline); border-radius: 10px;
+  background: var(--bg-raised); color: var(--ink-primary);
+  transition: border-color .14s var(--ease), box-shadow .18s var(--ease), background-color .18s var(--ease);
+}
+.trail-card::before { content: ""; position: absolute; left: -1px; top: 10px; bottom: 10px; width: 3px; border-radius: 0 3px 3px 0; background: transparent; }
+.trail-card:hover { border-color: var(--hairline-strong); }
+.trail-card.type-video::before { background: var(--t-video-ink); }
+.trail-card.is-stack { margin-bottom: 8px; box-shadow: 0 4px 0 -1px var(--bg-raised), 0 4px 0 0 var(--hairline), 0 8px 0 -2px var(--bg-raised), 0 8px 0 -1px var(--hairline); }
+.trail-card.is-active {
+  border-color: var(--stamp-line);
+  background: color-mix(in srgb, var(--stamp-bg) 38%, var(--bg-raised));
+  box-shadow: var(--shadow-lift);
+}
+.trail-card.is-active::before { background: var(--stamp-ink); }
+.trail-card.is-active.is-stack {
+  box-shadow: 0 4px 0 -1px var(--bg-raised), 0 4px 0 0 var(--stamp-line), 0 8px 0 -2px var(--bg-raised), 0 8px 0 -1px var(--hairline), var(--shadow-lift);
+}
+/* stitched bridge into the inspector */
+.trail-card.is-active::after { content: ""; position: absolute; top: 50%; right: -11px; width: 10px; border-top: 2px dashed var(--stamp-ink); }
+
+.trail-stamp {
+  width: 40px; height: 40px; display: grid; place-items: center; align-content: center; gap: 1px;
+  border: 1px solid var(--stamp-line); border-radius: 9px; background: var(--stamp-bg); color: var(--stamp-ink);
+}
+.trail-stamp svg { width: 18px; height: 18px; }
+.trail-stamp em { font: 700 9.5px/1 var(--font-mono); font-style: normal; letter-spacing: .02em; }
+.trail-body { min-width: 0; }
+.trail-row1 { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.trail-card-hit { min-width: 0; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.trail-card-hit::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 10px; }
+.trail-card-hit:focus { outline: none; }
+.trail-card-hit:focus-visible::after { outline: 2px solid var(--blue); outline-offset: 2px; }
+.trail-card-title {
+  display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+  color: var(--ink-primary); font: 600 14.5px/1.3 var(--font-ui); overflow-wrap: anywhere;
+}
+.trail-pill {
+  flex: none; display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px;
+  border: 1px solid var(--pill-line); border-radius: 999px; background: var(--pill-bg); color: var(--pill-ink);
+  font: 600 12px/1.2 var(--font-ui); white-space: nowrap;
+}
+.trail-pill.h-unrun { border-style: dashed; }
+.h-verified { --pill-bg: var(--h-verified-bg); --pill-ink: var(--h-verified-ink); --pill-line: var(--h-verified-line); }
+.h-borrowed { --pill-bg: var(--h-borrowed-bg); --pill-ink: var(--h-borrowed-ink); --pill-line: var(--h-borrowed-line); }
+.h-passive { --pill-bg: var(--h-passive-bg); --pill-ink: var(--h-passive-ink); --pill-line: var(--h-passive-line); }
+.h-failed { --pill-bg: var(--h-failed-bg); --pill-ink: var(--h-failed-ink); --pill-line: var(--h-failed-line); }
+.h-claimed { --pill-bg: var(--h-claimed-bg); --pill-ink: var(--h-claimed-ink); --pill-line: var(--h-claimed-line); }
+.h-unrun { --pill-bg: var(--h-unrun-bg); --pill-ink: var(--h-unrun-ink); --pill-line: var(--h-unrun-line); }
+.h-noted { --pill-bg: var(--h-noted-bg); --pill-ink: var(--h-noted-ink); --pill-line: var(--h-noted-line); }
+
+.trail-row2 { display: flex; align-items: center; min-width: 0; margin-top: 5px; color: var(--trail-meta); font: 500 12px/1.35 var(--font-ui); }
+.trail-concept { display: inline-flex; align-items: center; gap: 5px; min-width: 0; }
+.trail-concept b { flex: none; color: var(--ink-primary); font-weight: 600; }
+.trail-concept-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.trail-concept.is-quiet { color: var(--ink-secondary); font-style: italic; }
+.trail-module-dot { width: 7px; height: 7px; flex: none; border-radius: 50%; background: var(--blue); }
+.trail-sep { color: var(--hairline-strong); }
+.trail-tag {
+  position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px;
+  border: 1px dashed var(--h-borrowed-ink); border-radius: 6px; background: var(--h-borrowed-bg); color: var(--h-borrowed-ink);
+  font: 600 12px/1.3 var(--font-ui); cursor: pointer;
+}
+.trail-tag:hover { border-style: solid; }
+
+.trail-row3 { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 7px; margin-top: 5px; color: var(--trail-meta); font: 500 12px/1.35 var(--font-ui); }
+.trail-row3 time { font-variant-numeric: tabular-nums; }
+.trail-ver, .trail-fact { padding: 0 6px; border: 1px solid var(--hairline); border-radius: 5px; color: var(--ink-secondary); font: 500 12px/1.5 var(--font-mono); }
+.trail-exit { padding: 0 6px; border-radius: 5px; font: 600 12px/1.5 var(--font-mono); }
+.trail-exit.is-ok { background: var(--h-verified-bg); color: var(--h-verified-ink); }
+.trail-exit.is-fail { background: var(--h-failed-bg); color: var(--h-failed-ink); }
+.trail-chip { padding: 0 6px; border: 1px solid var(--t-mcp-line); border-radius: 5px; background: var(--t-mcp-bg); color: var(--t-mcp-ink); font: 600 12px/1.5 var(--font-ui); }
+.trail-stack-btn {
+  position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 4px; padding: 1px 8px;
+  border: 1px solid var(--hairline-strong); border-radius: 999px; background: var(--bg-inset); color: var(--ink-primary);
+  font: 600 12px/1.5 var(--font-mono); cursor: pointer;
+}
+.trail-stack-btn:hover, .trail-stack-btn[aria-expanded="true"] { border-color: var(--stamp-ink); color: var(--stamp-ink); }
+
+.trail-callout { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; padding: 6px 9px; border-radius: 7px; background: var(--h-passive-bg); color: var(--h-passive-ink); font: 500 12px/1.35 var(--font-ui); }
+.trail-callout b { font-weight: 600; }
+.trail-errsig { margin-top: 7px; overflow: hidden; color: var(--h-failed-ink); font: 500 12px/1.4 var(--font-mono); text-overflow: ellipsis; white-space: nowrap; }
+.trail-snippet {
+  display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+  margin-top: 7px; padding: 0 8px; border-left: 2px solid var(--stamp-line); color: var(--ink-secondary);
+  background: repeating-linear-gradient(transparent 0 17px, var(--hairline) 17px 18px);
+  font: italic 400 12px/18px var(--font-ui);
+}
+
+/* ---- expanded stack -------------------------------------------------------- */
+.trail-members { position: relative; z-index: 2; grid-column: 1 / -1; display: grid; gap: 2px; margin: 10px 0 0 52px; padding-left: 10px; border-left: 1px dashed var(--hairline-strong); animation: trailFold .2s var(--ease); }
+.trail-member {
+  width: 100%; min-height: 34px; display: flex; align-items: center; gap: 8px; padding: 4px 8px;
+  border: 1px solid transparent; border-radius: 7px; background: transparent; color: var(--ink-secondary);
+  font: 500 12px/1.3 var(--font-mono); text-align: left; cursor: pointer;
+}
+.trail-member:hover { background: var(--bg-inset); color: var(--ink-primary); }
+.trail-member:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; }
+.trail-member b { color: var(--ink-primary); font-weight: 600; }
+.trail-member.is-active { border-color: var(--stamp-line); background: var(--stamp-bg); color: var(--ink-primary); }
+.trail-mini { margin-left: auto; color: var(--pill-ink); font: 600 12px/1.3 var(--font-ui); font-style: normal; }
+
+/* ---- concept picker -------------------------------------------------------- */
+.trail-picker { position: relative; z-index: 2; margin-top: 8px; overflow: hidden; border: 1px solid var(--hairline-strong); border-radius: 8px; background: var(--bg-sheet); box-shadow: var(--shadow-lift); }
+.trail-picker input { width: 100%; min-height: 36px; padding: 0 10px; border: 0; border-bottom: 1px solid var(--hairline); outline: 0; background: var(--bg-raised); color: var(--ink-primary); font: 400 13px var(--font-ui); }
+.trail-picker-list { max-height: 230px; overflow-y: auto; padding: 4px 0; scrollbar-width: thin; }
+.trail-picker-group > span { display: block; padding: 8px 10px 3px; color: var(--ink-secondary); font: 600 11.5px/1.2 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; }
+.trail-picker-group button { width: 100%; min-height: 32px; padding: 4px 10px 4px 18px; border: 0; background: transparent; color: var(--ink-primary); font: 400 13px/1.3 var(--font-ui); text-align: left; cursor: pointer; }
+.trail-picker-group button:hover, .trail-picker-group button:focus-visible { outline: none; background: var(--blue-soft); }
+.trail-picker-empty { margin: 0; padding: 14px 10px; color: var(--ink-secondary); font: 400 12px var(--font-ui); }
+
+/* ---- empty ----------------------------------------------------------------- */
+.trail-empty { display: grid; justify-items: center; gap: 8px; padding: 40px 18px; color: var(--ink-secondary); text-align: center; }
+.trail-empty-mark { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid var(--h-verified-line); border-radius: 50%; background: var(--h-verified-bg); color: var(--h-verified-ink); font: 600 16px var(--font-ui); }
+.trail-empty b { color: var(--ink-primary); font: 600 14px/1.35 var(--font-ui); }
+.trail-empty small { max-width: 270px; font: 400 12px/1.45 var(--font-ui); }
+.trail-empty button { min-height: 34px; margin-top: 4px; padding: 0 14px; border: 1px solid var(--hairline-strong); border-radius: 8px; background: var(--bg-raised); color: var(--ink-primary); font: 500 13px var(--font-ui); cursor: pointer; }
+.trail-empty button:hover { border-color: var(--blue); color: var(--blue); }
+
+.trail-rail .rail-footer { border-top: 1px solid var(--hairline); color: var(--ink-secondary); font-size: 11.5px; }
+.trail-rail .rail-footer button { font-size: 12px; }
+
+/* ---- focus rings (both themes) --------------------------------------------- */
+.trail-tally button:focus-visible, .trail-modes button:focus-visible, .trail-sort:focus-visible,
+.trail-search-toggle:focus-visible, .trail-tag:focus-visible, .trail-stack-btn:focus-visible, .trail-empty button:focus-visible {
+  outline: 2px solid var(--blue); outline-offset: 2px;
+}
+
+/* ---- inspector handshake --------------------------------------------------- */
+#deskInspector { outline: none; }
+#deskInspector:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+#deskInspector.is-stitched { box-shadow: var(--shadow-paper), inset 3px 0 0 color-mix(in srgb, var(--blue) 55%, transparent); }
+
+/* ---- live capture entrance ------------------------------------------------- */
+@keyframes trailStitchIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+@keyframes trailWax { 0%, 35% { background-color: var(--ochre-soft); } 100% { background-color: var(--bg-raised); } }
+@keyframes trailFold { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+.trail-card.is-new { animation: trailStitchIn 260ms cubic-bezier(.22, 1, .36, 1), trailWax 1.2s ease-out; }
+
+/* ---- container-responsive density ------------------------------------------ */
+@container (max-width: 345px) {
+  .trail-tally button { font-size: 12px; }
+  .trail-modes button { padding: 0 8px; }
+  .trail-card { padding: 12px; column-gap: 10px; }
+  .trail-members { margin-left: 40px; }
+}
+@media (max-width: 650px) { .trail-list { max-height: 460px; } }
+@media (prefers-reduced-motion: reduce) {
+  .trail-card, .trail-controls { transition: none; }
+  .trail-card.is-new, .trail-members { animation: none; }
+}

@@ -1,0 +1,16 @@
+$ hdfs dfs -mkdir -p /user/cdac/lab4/input
+$ hdfs dfs -put data/orders.csv /user/cdac/lab4/input/
+$ hdfs dfs -put data/dim_product.csv /user/cdac/lab4/input/
+$ hdfs dfs -ls -R /user/cdac/lab4/input
+-rw-r--r--   3 cdac supergroup       1842 2026-12-02 09:30 /user/cdac/lab4/input/dim_product.csv
+-rw-r--r--   3 cdac supergroup     182944 2026-12-02 09:31 /user/cdac/lab4/input/orders.csv
+$ hdfs dfs -cat /user/cdac/lab4/input/dim_product.csv | head -n 3
+product_id,product_name,category
+101,HDFS Book,books
+102,Spark Toy,toys
+$ hdfs dfs -test -e /user/cdac/lab4/input/orders.csv
+$ echo $?
+0
+$ hdfs dfs -du -s /user/cdac/lab4/input
+184818  /user/cdac/lab4/input
+exit code 0

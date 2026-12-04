@@ -12,7 +12,7 @@ import type {
   DayMindmapProjection,
   SilverArtifact,
 } from '@corpus/contracts';
-import { dayKey as toDayKey } from './date-bucket.js';
+import { dayKey as toDayKey } from './date-bucket.ts';
 
 /** Max artifacts surfaced per concept (top-2 linked, spec 12.1). */
 export const MINDMAP_MAX_ARTIFACTS = 2;

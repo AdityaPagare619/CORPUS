@@ -12,9 +12,9 @@ import type {
   StickyNote,
   Session,
 } from '@corpus/contracts';
-import { dayKey } from './date-bucket.js';
-import { sha256Hex } from './sha256.js';
-import type { DecayConfig } from './config.js';
+import { dayKey } from './date-bucket.ts';
+import { sha256Hex } from './sha256.ts';
+import type { DecayConfig } from './config.ts';
 
 // ---------------------------------------------------------------------------
 // Internal types

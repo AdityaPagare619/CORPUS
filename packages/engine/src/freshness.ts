@@ -14,8 +14,8 @@
 // Status 'none' → R = 1 (not yet engaged; never decays).
 
 import type { BronzeEvent, ConceptState, Status, Band } from '@corpus/contracts';
-import type { DecayConfig } from './config.js';
-import { evalOne, sortEvents } from './honesty.js';
+import type { DecayConfig } from './config.ts';
+import { evalOne, sortEvents } from './honesty.ts';
 
 // ---------------------------------------------------------------------------
 // Internal helpers

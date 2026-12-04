@@ -5,7 +5,7 @@
 // redacted before any egress or hashing; §4: honesty evidence rules; §15:
 // path/trace normalization, metadata-only traces, idempotent ingest.
 
-import { sha256Hex } from './sha256.js';
+import { sha256Hex } from './sha256.ts';
 import type {
   ArtifactKind,
   BronzeEvent,

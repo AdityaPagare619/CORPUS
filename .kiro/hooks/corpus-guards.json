@@ -1,0 +1,40 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "gitignore-guard",
+      "trigger": "PostFileSave",
+      "matcher": "\\.gitignore$",
+      "action": {
+        "type": "command",
+        "command": "node -e \"const fs=require('fs');const s=fs.readFileSync('.gitignore','utf8');if(/^\\s*\\/?\\.kiro\\b/m.test(s)){console.error('BLOCKED: .kiro must NEVER be gitignored');process.exit(1);}\""
+      }
+    },
+    {
+      "name": "engine-purity-guard",
+      "trigger": "PostFileSave",
+      "matcher": "^packages/engine/src/.*\\.ts$",
+      "action": {
+        "type": "command",
+        "command": "node -e \"const fs=require('fs'),d=JSON.parse(fs.readFileSync(0,'utf8'));const p=d.filePath||d.path||'';if(p&&fs.existsSync(p)){const s=fs.readFileSync(p,'utf8');if(/from\\s+['\\\"](@supabase|node:fs|fs|path|window|document)/.test(s)||/\\bfetch\\s*\\(/.test(s)){console.error('BLOCKED: packages/engine must remain 100% pure (zero I/O, zero Supabase, zero DOM)');process.exit(1);}}\""
+      }
+    },
+    {
+      "name": "seed-1200h-validator",
+      "trigger": "PostFileSave",
+      "matcher": "^seed/.*\\.json$",
+      "action": {
+        "type": "command",
+        "command": "node -e \"const fs=require('fs');if(!fs.existsSync('seed/syllabus.cdac-pgcp-bda.json'))process.exit(0);const j=JSON.parse(fs.readFileSync('seed/syllabus.cdac-pgcp-bda.json','utf8'));const sum=(j.modules||[]).reduce((a,m)=>a+(m.hours||0),0);if(sum!==1200){console.error('BLOCKED: CDAC syllabus module hours must sum to 1200, got '+sum);process.exit(1);}\""
+      }
+    },
+    {
+      "name": "secret-scan-on-stop",
+      "trigger": "AgentStop",
+      "action": {
+        "type": "command",
+        "command": "node -e \"const cp=require('child_process');const diff=cp.execSync('git diff -U0').toString();if(/\\+(?!.*REDACTED).*(AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9_-]{20,}|eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9\\.)/.test(diff)){console.error('BLOCKED: Potential unredacted secret detected in git diff');process.exit(1);}\""
+      }
+    }
+  ]
+}

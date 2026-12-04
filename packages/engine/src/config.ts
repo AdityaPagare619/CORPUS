@@ -90,8 +90,16 @@ export function parseDecayConfig(
 // Syllabus
 // ---------------------------------------------------------------------------
 
-/** Kebab-case slug shape required for module and concept slugs. */
-const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+/** Kebab-case or dot-separated kebab-case slug shape required for module and concept slugs. */
+const SLUG_RE = /^[a-z0-9]+(?:[-.][a-z0-9]+)*$/;
+
+/** Offline MCQ mirror; no Zod dependency in this pure module. */
+export interface SeedQuestionMcq {
+  question: string;
+  choices: string[];
+  answerIndex: number;
+  explanation: string;
+}
 
 /** A concept node as carried inside a syllabus (mirrors contracts ConceptNode). */
 export interface SyllabusConcept {
@@ -102,6 +110,8 @@ export interface SyllabusConcept {
   weightHours: number;
   keywords: string[];
   seedQuestions: string[];
+  /** Optional offline MCQ mirror (`seed_questions`). */
+  seed_questions?: SeedQuestionMcq[];
   approved: boolean;
   source: 'seed' | 'user' | 'ai';
 }
@@ -130,6 +140,23 @@ export type SyllabusResult =
 
 function isRecord(v: unknown): v is Record<string, unknown> {
   return typeof v === 'object' && v !== null && !Array.isArray(v);
+}
+
+function isSeedQuestionMcq(v: unknown): v is SeedQuestionMcq {
+  if (!isRecord(v)) return false;
+  return (
+    typeof v['question'] === 'string' &&
+    v['question'].length > 0 &&
+    Array.isArray(v['choices']) &&
+    v['choices'].length >= 2 &&
+    v['choices'].every((c) => typeof c === 'string' && c.length > 0) &&
+    typeof v['answerIndex'] === 'number' &&
+    Number.isInteger(v['answerIndex']) &&
+    v['answerIndex'] >= 0 &&
+    v['answerIndex'] < (v['choices'] as string[]).length &&
+    typeof v['explanation'] === 'string' &&
+    v['explanation'].length > 0
+  );
 }
 
 function asArray(v: unknown): unknown[] | null {
@@ -310,9 +337,16 @@ export function validateSyllabus(raw: unknown): SyllabusResult {
       };
     }
 
-    const seedQuestions = (asArray(c['seedQuestions']) ?? asArray(c['seed_questions']) ?? []) as unknown[];
+    const seedQuestionsRaw = asArray(c['seedQuestions']);
+    const seedQuestionsFromMcq = (asArray(c['seed_questions']) ?? []).filter((q): q is string => typeof q === 'string');
+    const seedQuestions = (seedQuestionsRaw ?? seedQuestionsFromMcq ?? []) as unknown[];
     if (!seedQuestions.every((q) => typeof q === 'string')) {
       return { ok: false, error: `concept "${cSlug}": "seedQuestions" must be an array of strings when present` };
+    }
+
+    const seedQuestionsMcqRaw = asArray(c['seed_questions']) ?? [];
+    if (!seedQuestionsMcqRaw.every(isSeedQuestionMcq)) {
+      return { ok: false, error: `concept "${cSlug}": "seed_questions" must be an array of MCQ {question, choices, answerIndex, explanation} when present` };
     }
 
     const approved = c['approved'] === undefined ? true : c['approved'] === true;
@@ -327,6 +361,7 @@ export function validateSyllabus(raw: unknown): SyllabusResult {
       weightHours: cWeightRaw,
       keywords: cKeywords as string[],
       seedQuestions: seedQuestions as string[],
+      seed_questions: seedQuestionsMcqRaw,
       approved,
       source: cSource,
     };

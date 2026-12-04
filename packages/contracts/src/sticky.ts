@@ -1,7 +1,7 @@
 // StickyNote / DailySheet — capped deterministic daily signal cards and the
 // per-day Gold rollup of activity statistics.
 import { z } from 'zod';
-import { DayKeySchema, TsSchema } from './normalized-item';
+import { DayKeySchema, TsSchema } from './normalized-item.ts';
 
 export const StickyRuleIdSchema = z.enum([
   'watched-not-run',

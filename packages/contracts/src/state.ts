@@ -2,7 +2,7 @@
 // only on event-driven transitions (status / band); freshness & band are
 // derived at read time, so time-only decay never emits rows.
 import { z } from 'zod';
-import { TsSchema } from './normalized-item';
+import { TsSchema } from './normalized-item.ts';
 
 export const StatusSchema = z.enum(['none', 'ghost', 'borrowed', 'owned']);
 export type Status = z.infer<typeof StatusSchema>;

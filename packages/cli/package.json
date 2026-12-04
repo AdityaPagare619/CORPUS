@@ -1,0 +1,34 @@
+{
+  "name": "@corpus/cli",
+  "version": "0.0.0",
+  "description": "CORPUS CLI: init / watch / status / install-shell-hook. Offline-first, sha256 skip, editDelta, Windows EBUSY retry, ~/.corpus queue.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "corpus": "./bin/corpus.mjs"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest --run --passWithNoTests",
+    "build": "node ./scripts/build.mjs"
+  },
+  "dependencies": {
+    "@corpus/contracts": "*",
+    "@corpus/engine": "*",
+    "@corpus/parsers": "*",
+    "chokidar": "^3.6.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5"
+  }
+}

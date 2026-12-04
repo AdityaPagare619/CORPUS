@@ -2,7 +2,7 @@
 // untrusted-content envelope (requirement 13). Zero delete/update tools
 // exist by construction: no schema in this module can express one.
 import { z } from 'zod';
-import { ArtifactKindSchema, DayKeySchema, SlugSchema, TsSchema } from './normalized-item';
+import { ArtifactKindSchema, DayKeySchema, SlugSchema, TsSchema } from './normalized-item.ts';
 
 export const McpToolNameSchema = z.enum([
   'corpus_today',

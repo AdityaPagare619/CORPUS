@@ -1,0 +1,108 @@
+/* =========================================================================
+   SHARED VISUAL GRAMMAR — type stamps, mastery rings, honesty pills.
+   One source of truth consumed by Mindmap / Calendar / Vault (and mirrored by
+   the trail). Tokens live on :root + [data-theme="dark"] so any surface can use
+   them. Every ink was checked for >= 4.5:1 contrast on its own tint.
+   ========================================================================= */
+:root {
+  --cx-video-bg: #FCE8E6; --cx-video-ink: #C62828; --cx-video-line: #F2B8B5;
+  --cx-notebook-bg: #FFF1E0; --cx-notebook-ink: #A9480F; --cx-notebook-line: #F2C694;
+  --cx-python-bg: #E6F0FA; --cx-python-ink: #1D5B9B; --cx-python-line: #B5D1EC;
+  --cx-sql-bg: #FBF3DC; --cx-sql-ink: #865A00; --cx-sql-line: #EBD28C;
+  --cx-shell-bg: #EAE8E1; --cx-shell-ink: #2C2A25; --cx-shell-line: #C8C3B6;
+  --cx-pdf-bg: #F9E8EC; --cx-pdf-ink: #9E2A47; --cx-pdf-line: #E6B8C4;
+  --cx-image-bg: #E4F3F2; --cx-image-ink: #176B69; --cx-image-line: #AED9D7;
+  --cx-java-bg: #F4EAE4; --cx-java-ink: #8C3B1E; --cx-java-line: #DEC0B0;
+  --cx-note-bg: #EFEAF6; --cx-note-ink: #5F4B8B; --cx-note-line: #CFC2E3;
+  --cx-mcp-bg: #E5EEF4; --cx-mcp-ink: #234E70; --cx-mcp-line: #B3CCE0;
+  --cx-data-bg: #E9EEE6; --cx-data-ink: #3E5A35; --cx-data-line: #C5D3BE;
+  --cx-file-bg: #EFEBE3; --cx-file-ink: #4F4A40; --cx-file-line: #D2CABA;
+  /* mastery / honesty */
+  --cx-owned-bg: #E4F0E8; --cx-owned-ink: #24573F; --cx-owned-line: #B9D8C5;
+  --cx-borrowed-bg: #FBF0DC; --cx-borrowed-ink: #8F520A; --cx-borrowed-line: #EBCB97;
+  --cx-ghost-bg: #EFEAF6; --cx-ghost-ink: #5C4780; --cx-ghost-line: #D3C7E6;
+  --cx-rotting-bg: #FAE7E4; --cx-rotting-ink: #A3361F; --cx-rotting-line: #EDBAB1;
+  --cx-untouched-bg: transparent; --cx-untouched-ink: #6B6557; --cx-untouched-line: #C2B9A6;
+  --cx-failed-bg: #FAE7E4; --cx-failed-ink: #A3361F; --cx-failed-line: #EDBAB1;
+  --cx-claimed-bg: #EFEBE3; --cx-claimed-ink: #4F4A40; --cx-claimed-line: #D2CABA;
+}
+[data-theme="dark"] {
+  --cx-video-bg: #3A1B1A; --cx-video-ink: #FF6B6B; --cx-video-line: #6E2C2A;
+  --cx-notebook-bg: #352315; --cx-notebook-ink: #FF9D5C; --cx-notebook-line: #663E1E;
+  --cx-python-bg: #18293B; --cx-python-ink: #6CB4FF; --cx-python-line: #2A4A6B;
+  --cx-sql-bg: #332912; --cx-sql-ink: #F0B94B; --cx-sql-line: #614C1D;
+  --cx-shell-bg: #272A28; --cx-shell-ink: #E2DFD5; --cx-shell-line: #464C48;
+  --cx-pdf-bg: #361922; --cx-pdf-ink: #F27999; --cx-pdf-line: #632B3C;
+  --cx-image-bg: #152E2E; --cx-image-ink: #5FD4CF; --cx-image-line: #265453;
+  --cx-java-bg: #332018; --cx-java-ink: #E88B66; --cx-java-line: #5E3828;
+  --cx-note-bg: #272136; --cx-note-ink: #B59CE8; --cx-note-line: #493C66;
+  --cx-mcp-bg: #182936; --cx-mcp-ink: #6EB5E8; --cx-mcp-line: #2C4E69;
+  --cx-data-bg: #1F2A1E; --cx-data-ink: #A7D49A; --cx-data-line: #3A4D37;
+  --cx-file-bg: #272A28; --cx-file-ink: #D6D2C8; --cx-file-line: #464C48;
+  --cx-owned-bg: #1E332A; --cx-owned-ink: #7EE2B4; --cx-owned-line: #2F5444;
+  --cx-borrowed-bg: #3A2D1B; --cx-borrowed-ink: #F8BD61; --cx-borrowed-line: #5E4826;
+  --cx-ghost-bg: #302A3C; --cx-ghost-ink: #CDBDF0; --cx-ghost-line: #4A3F5E;
+  --cx-rotting-bg: #3B2724; --cx-rotting-ink: #F7988A; --cx-rotting-line: #6A3A33;
+  --cx-untouched-bg: transparent; --cx-untouched-ink: #A8A295; --cx-untouched-line: #555E56;
+  --cx-failed-bg: #3B2724; --cx-failed-ink: #F7988A; --cx-failed-line: #6A3A33;
+  --cx-claimed-bg: #2A2D2A; --cx-claimed-ink: #D6D2C8; --cx-claimed-line: #464C48;
+}
+
+/* ---- type stamp ----------------------------------------------------------- */
+.cx-stamp {
+  --s-bg: var(--cx-file-bg); --s-ink: var(--cx-file-ink); --s-line: var(--cx-file-line);
+  width: 40px; height: 40px; flex: none; display: grid; place-items: center; align-content: center; gap: 1px;
+  border: 1px solid var(--s-line); border-radius: 9px; background: var(--s-bg); color: var(--s-ink);
+}
+.cx-stamp svg { width: 18px; height: 18px; }
+.cx-stamp em { font: 700 9.5px/1 var(--font-mono); font-style: normal; letter-spacing: .02em; }
+.cx-stamp.cx-sm { width: 30px; height: 30px; border-radius: 7px; }
+.cx-stamp.cx-sm svg { width: 14px; height: 14px; }
+.cx-stamp.cx-sm em { display: none; }
+.cx-stamp.cx-lg { width: 48px; height: 48px; border-radius: 11px; }
+.cx-stamp.cx-lg svg { width: 22px; height: 22px; }
+.cx-stamp[data-vt="video"] { --s-bg: var(--cx-video-bg); --s-ink: var(--cx-video-ink); --s-line: var(--cx-video-line); }
+.cx-stamp[data-vt="notebook"] { --s-bg: var(--cx-notebook-bg); --s-ink: var(--cx-notebook-ink); --s-line: var(--cx-notebook-line); }
+.cx-stamp[data-vt="python"] { --s-bg: var(--cx-python-bg); --s-ink: var(--cx-python-ink); --s-line: var(--cx-python-line); }
+.cx-stamp[data-vt="sql"] { --s-bg: var(--cx-sql-bg); --s-ink: var(--cx-sql-ink); --s-line: var(--cx-sql-line); }
+.cx-stamp[data-vt="shell"] { --s-bg: var(--cx-shell-bg); --s-ink: var(--cx-shell-ink); --s-line: var(--cx-shell-line); }
+.cx-stamp[data-vt="pdf"] { --s-bg: var(--cx-pdf-bg); --s-ink: var(--cx-pdf-ink); --s-line: var(--cx-pdf-line); }
+.cx-stamp[data-vt="image"] { --s-bg: var(--cx-image-bg); --s-ink: var(--cx-image-ink); --s-line: var(--cx-image-line); }
+.cx-stamp[data-vt="java"] { --s-bg: var(--cx-java-bg); --s-ink: var(--cx-java-ink); --s-line: var(--cx-java-line); }
+.cx-stamp[data-vt="note"] { --s-bg: var(--cx-note-bg); --s-ink: var(--cx-note-ink); --s-line: var(--cx-note-line); }
+.cx-stamp[data-vt="mcp"] { --s-bg: var(--cx-mcp-bg); --s-ink: var(--cx-mcp-ink); --s-line: var(--cx-mcp-line); }
+.cx-stamp[data-vt="data"] { --s-bg: var(--cx-data-bg); --s-ink: var(--cx-data-ink); --s-line: var(--cx-data-line); }
+
+/* ---- honesty / mastery pill ----------------------------------------------- */
+.cx-pill {
+  --p-bg: var(--cx-claimed-bg); --p-ink: var(--cx-claimed-ink); --p-line: var(--cx-claimed-line);
+  display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px; border: 1px solid var(--p-line);
+  border-radius: 999px; background: var(--p-bg); color: var(--p-ink); font: 600 12px/1.2 var(--font-ui); white-space: nowrap;
+}
+.cx-pill svg { width: 12px; height: 12px; }
+.cx-pill[data-h="owned"], .cx-pill[data-h="verified"] { --p-bg: var(--cx-owned-bg); --p-ink: var(--cx-owned-ink); --p-line: var(--cx-owned-line); }
+.cx-pill[data-h="borrowed"] { --p-bg: var(--cx-borrowed-bg); --p-ink: var(--cx-borrowed-ink); --p-line: var(--cx-borrowed-line); }
+.cx-pill[data-h="ghost"], .cx-pill[data-h="passive"] { --p-bg: var(--cx-ghost-bg); --p-ink: var(--cx-ghost-ink); --p-line: var(--cx-ghost-line); }
+.cx-pill[data-h="rotting"], .cx-pill[data-h="failed"] { --p-bg: var(--cx-rotting-bg); --p-ink: var(--cx-rotting-ink); --p-line: var(--cx-rotting-line); }
+.cx-pill[data-h="untouched"] { --p-bg: var(--cx-untouched-bg); --p-ink: var(--cx-untouched-ink); --p-line: var(--cx-untouched-line); border-style: dashed; }
+.cx-pill[data-h="claimed"] { --p-bg: var(--cx-claimed-bg); --p-ink: var(--cx-claimed-ink); --p-line: var(--cx-claimed-line); }
+
+/* ---- wax-crayon mastery ring ---------------------------------------------- */
+.cx-ring {
+  --r-ink: var(--cx-untouched-ink); --r-line: var(--cx-untouched-line);
+  position: relative; display: grid; place-items: center; flex: none; color: var(--r-ink);
+}
+.cx-ring svg { transform: rotate(-90deg); }
+.cx-ring .cx-ring-track { stroke: var(--r-line); opacity: .45; }
+.cx-ring .cx-ring-fill { stroke: var(--r-ink); transition: stroke-dashoffset .18s var(--ease), stroke .18s var(--ease); }
+.cx-ring b { position: absolute; font: 600 12px/1 var(--font-mono); color: var(--r-ink); }
+.cx-ring.cx-ring-lg b { font-size: 15px; }
+.cx-ring[data-m="owned"] { --r-ink: var(--cx-owned-ink); --r-line: var(--cx-owned-line); }
+.cx-ring[data-m="borrowed"] { --r-ink: var(--cx-borrowed-ink); --r-line: var(--cx-borrowed-line); }
+.cx-ring[data-m="ghost"] { --r-ink: var(--cx-ghost-ink); --r-line: var(--cx-ghost-line); }
+.cx-ring[data-m="rotting"] { --r-ink: var(--cx-rotting-ink); --r-line: var(--cx-rotting-line); }
+.cx-ring[data-m="untouched"] { --r-ink: var(--cx-untouched-ink); --r-line: var(--cx-untouched-line); }
+.cx-ring[data-m="untouched"] .cx-ring-fill { display: none; }
+.cx-ring[data-m="rotting"] .cx-ring-fill { animation: cxRingPulse 1.8s ease-in-out infinite; }
+@keyframes cxRingPulse { 0%, 100% { opacity: 1; } 50% { opacity: .5; } }
+@media (prefers-reduced-motion: reduce) { .cx-ring[data-m="rotting"] .cx-ring-fill { animation: none; } }

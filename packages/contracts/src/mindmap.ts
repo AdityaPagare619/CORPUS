@@ -2,7 +2,7 @@
 // projection: 2–8 concepts + exact artifacts/errors touched on a day. No
 // extra tables; computed from the bronze log at read time.
 import { z } from 'zod';
-import { DayKeySchema, SlugSchema } from './normalized-item';
+import { DayKeySchema, SlugSchema } from './normalized-item.ts';
 
 /** Artifact reference attached to a projected concept (top linked, max 2). */
 export const MindmapArtifactRefSchema = z.object({

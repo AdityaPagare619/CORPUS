@@ -121,11 +121,11 @@ export type NormalizedItem = z.infer<typeof NormalizedItemSchema>;
 
 // ---- Shared primitive schemas consumed by the Wave-1 entity contracts (task 1.2) ----
 
-/** Kebab-case slug (concepts, modules, manual assignments). */
+/** Kebab-case or dot-separated kebab-case slug (concepts, modules, manual assignments). */
 export const SlugSchema = z
   .string()
   .min(1)
-  .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'must be kebab-case');
+  .regex(/^[a-z0-9]+(?:[-.][a-z0-9]+)*$/, 'must be kebab-case or dot-separated kebab-case');
 export type Slug = z.infer<typeof SlugSchema>;
 
 /** Calendar day key, YYYY-MM-DD (IST day bucketing output). */
